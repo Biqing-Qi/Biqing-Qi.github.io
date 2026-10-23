@@ -1,5 +1,5 @@
 # 🔥 News
-- *2026.10*: “Meta Expert: Cross-Layer Expert Sharing for Storage- and Retrieval-Efficient MoE” [Paper Link](https://arxiv.org/pdf/2610.28578)
+- *2026.10*: “Meta Expert: Cross-Layer Expert Sharing for Storage- and Retrieval-Efficient MoE” [Paper Link](https://arxiv.org/pdf/2610.27598)
 - *2026.10*: 🔥“Sage-A1.5: From Long-Horizon Execution to Scientific Exploration with Capability Composition” [Project Page](https://alpha-innovator.github.io/Sage-A1.5/#capabilities) [Paper Link](https://arxiv.org/pdf/2610.28578)
 - *2026.09*: 🎉 One paper is accepted by TPAMI
 - *2026.09*: 🎉 🔥“Autonomous Chemical Mechanistic Discovery through Agentic Reasoning and Validation”  [Project Page](https://github.com/JetAstra/Arche-Harness) [Paper Link](https://arxiv.org/pdf/2609.11147)

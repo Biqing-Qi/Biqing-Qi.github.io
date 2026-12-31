@@ -15,11 +15,11 @@
   <meta property="og:url" content="https://biqing-qi.github.io/">
   <link rel="canonical" href="https://biqing-qi.github.io/">
   <link rel="icon" href="assets/qi/seal.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/qi/style.css">
+  <link rel="stylesheet" href="assets/qi/style.css?v=2">
   <script>
     try {
-      if (localStorage.getItem('biqing.motion') === 'off') document.documentElement.classList.add('still');
-      if (localStorage.getItem("biqing.lang") === "zh") document.documentElement.lang = "zh"; } catch (_) {}
+      if (localStorage.getItem("biqing.lang") === "zh") document.documentElement.lang = "zh";
+    } catch (_) {}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Biqing Qi","alternateName":"齐弼卿","url":"https://biqing-qi.github.io/","image":"https://biqing-qi.github.io/assets/qi/biqing-qi.jpg","sameAs":["https://github.com/Biqing-Qi","https://scholar.google.com/citations?user=KQ5dLfYAAAAJ"],"affiliation":[{"@type":"Organization","name":"Shanghai Artificial Intelligence Laboratory"},{"@type":"Organization","name":"The University of Hong Kong"}]}
@@ -59,12 +59,6 @@
 {% capture sdar_logo %}<img src="assets/qi/demos/sdar-mark.svg" alt="" width="38" height="29">{% endcapture %}
 {% capture icon_paper %}<svg class="icon" aria-hidden="true"><use href="#i-paper"/></svg>{% endcapture %}
 {% capture icon_code %}<svg class="icon" aria-hidden="true"><use href="#i-git"/></svg>{% endcapture %}
-{% capture cover_control %}
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path class="hold" d="M6 5h4v14H6zM14 5h4v14h-4z"/>
-            <path class="resume" d="M7 4v16l13-8z"/>
-          </svg>
-{% endcapture %}
 {% assign sample_words = 'complex tasks in parallel' | split: ' ' %}
 {% capture decode_field %}
           <div class="cube"><canvas width="1100" height="450" aria-hidden="true"></canvas></div>
@@ -138,9 +132,6 @@
     </div>
     <div class="portrait"><img src="assets/qi/biqing-qi.jpg" alt="Biqing Qi · 齐弼卿" fetchpriority="high" width="1254" height="1254"></div>
   </div>
-  <button class="motion-control enhanced" hidden type="button" aria-label="Pause animation" title="Pause animation">
-    <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path class="pause" d="M6.5 5h3.6v14H6.5zm7.4 0h3.6v14h-3.6z"/><path class="play" d="M7 4.5v15L19 12z"/></svg>
-  </button>
 </section>
 <section class="wrap block highlights" id="research" aria-labelledby="r-title">
   <div class="section-head">
@@ -171,9 +162,6 @@
           </div>
           <svg class="icon enlarge" aria-hidden="true"><use href="#i-expand"/></svg>
         </a>
-        <button type="button" class="cover-play enhanced" aria-label="Pause parallel decoding">
-          {{ cover_control }}
-        </button>
         <noscript><a href="{{ sdar_url }}#sampler"><img src="assets/qi/sdar-preview.png" width="1092" height="448" alt="SDAR2 · Parallel decoding"></a></noscript>
       </div>
       {% else %}
@@ -201,7 +189,6 @@
           </div>
           <svg class="icon enlarge" aria-hidden="true"><use href="#i-expand"/></svg>
         </a>
-        <button type="button" class="cover-play enhanced" aria-label="Pause the AI agent workflow">{{ cover_control }}</button>
         <noscript><a href="{{ sdar_url }}#chem"><img src="assets/qi/marti-arche.png" width="1092" height="448" alt="MARTI-ARCHE · Agent collaboration on an organic solar cell concept"></a></noscript>
       </div>
       {% endif %}
@@ -690,7 +677,7 @@
 <script type="application/json" id="lab-data">{{ site.data.qi_mechanism.data }}</script>
 <script type="application/json" id="irc-frames">{{ site.data.qi_sdar2.irc }}</script>
 <script src="assets/qi/profile.js"></script>
-<script src="assets/qi/motion.js"></script>
-<script src="assets/qi/demos.js"></script>
+<script src="assets/qi/motion.js?v=2"></script>
+<script src="assets/qi/demos.js?v=2"></script>
 </body>
 </html>

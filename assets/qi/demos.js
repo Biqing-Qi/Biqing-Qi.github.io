@@ -6,7 +6,7 @@
   const root = document.documentElement;
   const viewer = $('#demo-viewer');
   const reduced = matchMedia('(prefers-reduced-motion:reduce)');
-  const still = () => reduced.matches || root.classList.contains('still');
+  let reduceMotion = reduced.matches;
   const lang = (en,zh) => root.lang === 'zh' ? zh : en;
   const {sin,cos,PI,min,max,round,abs} = Math;
   const clamp = (x,a=0,b=1) => min(b,max(a,x));
@@ -239,7 +239,7 @@
     else window.addEventListener('resize',redraw,{passive:true});
     const hit=box.closest('a')||box;
     hit.addEventListener('pointermove',e=>{
-      if(e.pointerType==='touch'||still())return;
+      if(e.pointerType==='touch'||reduceMotion)return;
       const bounds=box.getBoundingClientRect();
       hand.x=e.clientX-bounds.left;hand.y=e.clientY-bounds.top;hand.target=1;
     },{passive:true});
@@ -315,7 +315,7 @@
       if(!w||!h)return;
       last=ms;elapsed=clock;scene(ms,fix);
       if(!resize){
-        if(still())hand.reach=hand.target=0;
+        if(reduceMotion)hand.reach=hand.target=0;
         hand.reach+=(hand.target-hand.reach)*.14;
       }
       const f=clock,a=tau*f,progress=ms/times.decode;
@@ -491,7 +491,7 @@
     });
   }
   // Each project has an independent clock. The large player starts on the
-  // exact frame shown on the selected project, even when that card is paused.
+  // exact frame shown on the selected project.
   const decodeCard=$('.live-decoding'), chemCard=$('.live-chemistry');
   const paintCover=createField($('.mini-board'),false);
   function decodingFrame(card) {
@@ -504,12 +504,9 @@
   // The chemistry study shares playback preferences and visibility with the decoder.
   const study=createStudy();
   const cards=[
-    {link:decodeCard, paint:decodingFrame, start:800, stillTime:11200,
-      play:['Play decoding and self-correction','播放并行解码与自我纠错'], pause:['Pause decoding and self-correction','暂停并行解码与自我纠错']},
-    {link:chemCard, paint:study.paintMini, start:400, stillTime:7900,
-      play:['Play the AI agent workflow','播放多智能体演示'], pause:['Pause the AI agent workflow','暂停多智能体演示']}
+    {link:decodeCard, paint:decodingFrame, start:800, stillTime:11200, duration:11200},
+    {link:chemCard, paint:study.paintMini, start:400, stillTime:7900, duration:27000}
   ];
-  const paused=card=>card.manual===null?still():card.manual;
   let coverFrame=0;
   function tickCovers(t) {
     for(const card of cards) {
@@ -524,14 +521,9 @@
     coverFrame=requestAnimationFrame(tickCovers);
   }
   function syncCovers() {
-    const visible=!document.hidden&&!$('dialog[open]');
+    const visible=!reduceMotion&&!document.hidden&&!$('dialog[open]');
     for(const card of cards) {
-      const stopped=paused(card);
-      const title=lang(...(stopped?card.play:card.pause));
-      card.button.classList.toggle('paused',stopped);
-      card.button.setAttribute('aria-label',title);
-      card.button.title=title;
-      card.running=visible&&card.inView&&!stopped;
+      card.running=visible&&card.inView;
       if(!card.running)card.previous=null;
     }
     if(cards.some(card=>card.running)) {
@@ -541,10 +533,10 @@
       coverFrame=0;
     }
   }
-  function preferenceChanged() {
+  function preferenceChanged(event) {
+    if(event)reduceMotion=event.matches;
     for(const card of cards){
-      card.manual=null;
-      card.time=still()?card.stillTime:card.start;
+      card.time=reduceMotion?card.stillTime:card.start;
       card.position=card.paint(card);
     }
     syncCovers();
@@ -557,26 +549,16 @@
     syncCovers();
   },{threshold:[0,.12]}):null;
   for(const card of cards) {
-    card.button=$('.cover-play',card.link.parentElement);
-    card.duration=card.link===chemCard?27000:11200;
     card.previous=null;
     card.inView=!visibility;
-    card.button.addEventListener('click',()=>{
-      card.manual=!paused(card);
-      syncCovers();
-    });
     if(visibility)visibility.observe(card.link);
   }
   const dialogObserver=new MutationObserver(syncCovers);
   all('dialog').forEach(dialog=>dialogObserver.observe(dialog,{attributes:true,attributeFilter:['open']}));
   document.addEventListener('visibilitychange',syncCovers);
   if(reduced.addEventListener)reduced.addEventListener('change',preferenceChanged);
+  else reduced.addListener(preferenceChanged);
   new MutationObserver(()=>{decodingFrame(cards[0]);cards[1].paint(cards[1]);syncCovers()}).observe(root,{attributeFilter:['lang']});
-  let globalPaused=root.classList.contains('still');
-  new MutationObserver(()=>{
-    const state=root.classList.contains('still');
-    if(globalPaused!==state){globalPaused=state;preferenceChanged()}
-  }).observe(root,{attributeFilter:['class']});
   preferenceChanged();
   study.start();
 
@@ -690,7 +672,7 @@
   document.addEventListener('visibilitychange',()=>{
     if(document.hidden && viewer.open){pause();video.pause()}
   });
-  if(reduced.addEventListener)reduced.addEventListener('change',()=>{if(reduced.matches)pause()});
+  if(reduced.addEventListener)reduced.addEventListener('change',event=>{if(event.matches)pause()});
   video.addEventListener('error',()=>{if(video.hasAttribute('src'))$('.media-error',viewer).hidden=false});
   function stopMedia() {
     pause();
@@ -717,13 +699,13 @@
       details.textContent=lang('SDAR2-VLA · Recorded trials','SDAR2-VLA · 试验录像');
       video.src=video.dataset.file;
       video.preload='metadata';
-      if(!still())video.play().catch(()=>{ /* Native controls remain available. */ });
+      if(!reduceMotion)video.play().catch(()=>{ /* Native controls remain available. */ });
     } else {
       if(name==='chem') {camera=card?{...card.pose}:initialCamera();adjustSize()}
-      const start=still()?(name==='chem'?saddle/finalIndex:1):0;
+      const start=reduceMotion?(name==='chem'?saddle/finalIndex:1):0;
       showFrame(card?card.position:start);
       playbackLabel();
-      if(card ? !paused(card) : !still())run();
+      if(!reduceMotion)run();
     }
   }
   all('[data-demo]').forEach(link=>{
@@ -1449,9 +1431,9 @@
       if(!lab.showModal||lab.open)return;
       lab.showModal();
       rateLab=1;
-      const card=cards[1],shown=card.position;
-      if(start!==null)selectCase(start,still()?stops[start?3:2]:0,!still());
-      else selectCase(shown.ni,shown.time,!paused(card));
+      const shown=cards[1].position;
+      if(start!==null)selectCase(start,reduceMotion?stops[start?3:2]:0,!reduceMotion);
+      else selectCase(shown.ni,shown.time,!reduceMotion);
     }
     for(const link of [chemCard,...all('[data-lab-open]')]) {
       if(!lab.showModal)break;
@@ -1462,7 +1444,7 @@
       });
     }
     caseButtons.forEach((b,i)=>b.addEventListener('click',()=>{
-      if(caseNo!==i)selectCase(i,still()?stops[i?3:2]:0,!!rafLab&&!still());
+      if(caseNo!==i)selectCase(i,reduceMotion?stops[i?3:2]:0,!!rafLab&&!reduceMotion);
     }));
     stageButtons.forEach((b,i)=>b.addEventListener('click',()=>inspect(stops[i])));
     find('.lab-points').addEventListener('click',e=>{
@@ -1503,7 +1485,7 @@
       if(delta){e.preventDefault();rotate(turn.x+delta[0],turn.y+delta[1])}
     });
     document.addEventListener('visibilitychange',()=>{if(document.hidden&&lab.open)pauseLab()});
-    if(reduced.addEventListener)reduced.addEventListener('change',()=>{if(still())pauseLab()});
+    if(reduced.addEventListener)reduced.addEventListener('change',event=>{if(event.matches)pauseLab()});
     if('ResizeObserver' in window) {
       const adapt=new ResizeObserver(()=>{
         if(lab.open)renderLab();

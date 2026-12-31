@@ -575,19 +575,6 @@ html[lang=en] .xhs-zh { display: none }
   .terrain { mask-image:linear-gradient(to right,transparent 19%,#0001 29%,#0009 40%,black 55%) }
 }
 .terrain.ready canvas { display:block }
-.motion-control { position:absolute; right:clamp(18px,2.15vw,40px); bottom:18px; z-index:1; width:34px; height:34px; display:grid; place-items:center; border-radius:50%; border:1px solid #154e4028; color:#245d51; background:#ffffffe6; box-shadow:0 2px 7px #154e4010 }
-.motion-control::after { content:''; position:absolute; inset:-5px }
-.motion-control:hover { background:#fff; color:var(--deep); border-color:#28685b90 }
-.motion-control svg { display:block; width:16px; height:16px }
-.motion-control .play, .still .motion-control .pause { display:none }
-.still .motion-control .play { display:block }
-@media(max-width:720px) {
-  .motion-control { width:30px; height:30px; top:calc(5px + clamp(94px,28vw,132px)); right:var(--gutter); bottom:auto }
-  .motion-control svg { width:14px; height:14px }
-}
-@media(max-width:370px) {
-  .motion-control { top:94px; right:calc(var(--gutter) - 4px) }
-}
 
 @media(prefers-reduced-motion:no-preference) {
   .hero.arrive .intro > :not(.portrait) { animation:intro-rise .76s cubic-bezier(.18,.8,.23,1) both }
@@ -621,7 +608,6 @@ html[lang=en] .xhs-zh { display: none }
 @keyframes flight { from { transform:translate(-44px,9px); opacity:0 } 35% { opacity:.85 } }
 @keyframes mist-in { from { transform:translate(13px,4px); opacity:.4 } }
 @keyframes peaks-in { from { transform:translate(0,15px); opacity:.5 } }
-.still *, .still *::before, .still *::after { animation:none !important; transition:none !important }
 
 /* Portrait and the three on-page examples from the SDAR2 project. */
 .portrait { padding:6px; box-shadow:0 0 0 1px #24796912,0 5px 25px #133a2f15 }
@@ -793,8 +779,7 @@ html[lang=zh] .lab-mini-heading {font:600 clamp(14px,3.3cqi,20px)/1.3 var(--seri
 .lab-mini-step div span {margin-top:2px;color:#815436;font-size:clamp(10.5px,2.31cqi,13px);font-weight:480;white-space:nowrap}
 .lab-mini-step.is-active b {color:#a3411b}
 .lab-spark {position:absolute;right:0;bottom:16.67%;transform:translateY(50%);width:32%;overflow:visible}
-.agents-art .cover-play,.agents-art .enlarge,.marti .resources .lab-link {color:#984826}
-.agents-art .cover-play:hover {color:white;background:#9c4e29}
+.agents-art .enlarge,.marti .resources .lab-link {color:#984826}
 .live-chemistry:is(:hover,:focus-visible) .enlarge {color:#5b2712}
 html:not(.js) .live-chemistry {display:none}
 @container (max-width:450px) {
@@ -999,8 +984,8 @@ html[lang=zh] #lab-question {font-weight:600;letter-spacing:.015em}
   .lab-job {gap:5px}
 }
 @media(prefers-reduced-motion:no-preference) {
-  html:not(.still) #mechanism[open] {animation:demo-open .24s ease-out backwards}
-  html:not(.still) .lab-icon {transition:color .23s,background-color .23s,box-shadow .23s}
+  #mechanism[open] {animation:demo-open .24s ease-out backwards}
+  .lab-icon {transition:color .23s,background-color .23s,box-shadow .23s}
 }
 .feature > p.zh {text-wrap:balance}
 @container (max-width:515px) {
@@ -1056,19 +1041,9 @@ html[lang=zh] .beam-title {font:600 clamp(15px,3.3cqi,20px)/1.25 var(--serif);le
 }
 
 
-.cover-play {
-  position:absolute; bottom:clamp(8px,2.3cqi,14px); left:clamp(8px,2.3cqi,14px);
-  width:31px; height:31px; display:grid; place-items:center; border-radius:50%;
-  color:#31577d; background:#ffffffeb; box-shadow:0 1px 5px #1d3f671b;
-}
-.cover-play svg { width:16px; height:16px }
-.cover-play .resume,.cover-play.paused .hold { display:none }
-.cover-play.paused .resume { display:block }
-.cover-play:hover { color:white; background:#31577d }
 .enlarge { position:absolute; top:11px; right:12px; width:16px; height:16px; color:#516f92 }
 .live-decoding:is(:hover,:focus-visible) .enlarge { color:#113e6c }
 html:not(.js) .live-decoding { display:none }
-.cover-play::after { content:''; position:absolute; inset:-6px; border-radius:50% }
 .sdar .resources .sdar-demos { color:#2e6082; white-space:nowrap }
 .sdar-demos .icon { width:18px; height:18px }
 .feature .resources { align-items:center; gap:6px clamp(11px,4.2cqi,23px); flex-wrap:wrap }
@@ -1120,7 +1095,7 @@ html:not(.js) .live-decoding { display:none }
   html[lang=en] .topics button:first-child { grid-row:span 2 }
 }
 
-@media print { .cover-play, .enlarge, .sdar-demos { display:none !important } }
+@media print { .enlarge, .sdar-demos { display:none !important } }
 
 
 @font-face {
@@ -1461,8 +1436,7 @@ html[lang=zh] .repair-heading {font-weight:600;letter-spacing:.03em}
 .agent-network .lab-mini-step b {white-space:nowrap;font-size:clamp(11px,2.55cqi,14.5px);font-weight:550;line-height:1.18;color:#203e37}
 .agent-network .is-active .lab-icon {background:#156456;color:white;border-color:#146052;box-shadow:0 0 0 4px #48a48622,0 3px 10px #246a5e20}
 .agent-network .is-active b {color:#095747}
-.agents-art .cover-play,.agents-art .enlarge,.marti .resources .lab-link {color:#176355}
-.agents-art .cover-play:hover {color:white;background:#145d50}
+.agents-art .enlarge,.marti .resources .lab-link {color:#176355}
 .live-chemistry:is(:hover,:focus-visible) .enlarge {color:#092d27}
 .marti {--tone:#146a5b}
 @container(max-width:450px){

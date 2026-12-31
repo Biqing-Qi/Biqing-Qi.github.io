@@ -2,19 +2,16 @@
 // The motion is independent from the portrait and the typographic layout.
 (() => {
   'use strict';
-  const root=document.documentElement;
   const hero=document.getElementById('about-me');
   const panel=hero.querySelector('.terrain');
   const canvas=panel.querySelector('canvas');
   const c=canvas.getContext('2d');
-  const button=hero.querySelector('.motion-control');
   if(!c||!window.matchMedia)return;
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  let reduceMotion=reduce.matches;
   const fine=matchMedia('(hover:hover) and (pointer:fine)');
   const {sin,cos,exp,PI,min,max}=Math;
   const turn=2*PI;
-  const still=()=>root.classList.contains('still');
-  const canMove=()=>!reduce.matches&&!still();
   const noise=n=>{const a=sin(n*156.13+2.32)*8257.14;return a-Math.floor(a)};
   let width=0,height=0,small=false,time=0,frame=0,last=0,visible=true;
   let tilt=0,target=0,drift=0,aim=0;
@@ -198,7 +195,7 @@
     if(!panel.classList.contains('ready'))panel.classList.add('ready');
   }
   function resize() {
-    if(reduce.matches || (still()&&!width))return;
+    if(reduceMotion)return;
     const w=panel.clientWidth,h=panel.clientHeight;
     if(!w||!h)return;
     const scale=min(2,max(1.5,devicePixelRatio||1),Math.sqrt(2000000/(w*h)));
@@ -209,7 +206,7 @@
     draw();
   }
   function tick(now){
-    if(!canMove()||document.hidden||!visible) {frame=0;return}
+    if(reduceMotion||document.hidden||!visible) {frame=0;return}
     frame=requestAnimationFrame(tick);
     if(now-last<(small?39:32))return;
     const dt=min(.08,(now-last)/1000);
@@ -218,31 +215,23 @@
     drift+=(aim-drift)*ease;tilt+=(target-tilt)*ease;
     if(width)draw();
   }
-  function label() {
-    const zh=root.lang==='zh';
-    const text = still() ? (zh ? '播放动效' : 'Play animation') : (zh ? '暂停动效' : 'Pause animation');
-    button.title=text;
-    button.setAttribute('aria-label',text);
-    button.hidden=reduce.matches;
-  }
   function sync() {
     cancelAnimationFrame(frame);
     frame=0;
-    label();
-    if (reduce.matches) {
+    if (reduceMotion) {
       panel.classList.remove('ready');
       width=height=0;drops.length=0;
       canvas.width=canvas.height=1;
       return;
     }
-    if (!canMove() || !visible || document.hidden) return;
+    if (!visible || document.hidden) return;
     resize();
     last=performance.now();
     frame=requestAnimationFrame(tick);
   }
 
   function touchWater(event,press) {
-    if (!canMove() || (!press && (!fine.matches || event.pointerType==='touch')))return;
+    if (reduceMotion || (!press && (!fine.matches || event.pointerType==='touch')))return;
     if (event.target.closest('button,a'))return;
     const rect=panel.getBoundingClientRect();
     const x=event.clientX-rect.left,y=event.clientY-rect.top;
@@ -256,12 +245,6 @@
   hero.addEventListener('pointermove',e=>touchWater(e,false),{passive:true});
   hero.addEventListener('pointerdown',e=>touchWater(e,true),{passive:true});
   hero.addEventListener('pointerleave',()=>{aim=target=0});
-  button.addEventListener('click', () => {
-    root.classList.toggle('still');
-    hero.classList.remove('arrive');
-    try { localStorage.setItem('biqing.motion',still() ? 'off' : 'on'); } catch (_) {}
-    sync();
-  });
   if ('IntersectionObserver' in window) {
     visible = hero.getBoundingClientRect().bottom>0;
     new IntersectionObserver(([entry]) => {
@@ -272,10 +255,13 @@
   if ('ResizeObserver' in window) new ResizeObserver(resize).observe(panel);
   window.addEventListener('resize',resize,{passive:true});
   document.addEventListener('visibilitychange',sync);
-  new MutationObserver(label).observe(root,{attributes:true,attributeFilter:['lang']});
-  if (reduce.addEventListener) reduce.addEventListener('change',sync);
-  else reduce.addListener(sync);
-  if (canMove() && (!location.hash || location.hash==='#about-me') && window.scrollY<10) {
+  function onMotionChange(event) {
+    reduceMotion=event.matches;
+    sync();
+  }
+  if (reduce.addEventListener) reduce.addEventListener('change',onMotionChange);
+  else reduce.addListener(onMotionChange);
+  if (!reduceMotion && (!location.hash || location.hash==='#about-me') && window.scrollY<10) {
     hero.classList.add('arrive');
     window.setTimeout(()=>hero.classList.remove('arrive'),1100);
   }

@@ -27,6 +27,12 @@ interns:
     en: Shanghai Jiao Tong University · Second-year PhD student
     zh: 上海交通大学 · 博士二年级
     joint: true
+  - name: Kaifeng Liu
+    name_zh: 刘凯峰
+    photo: kaifeng-liu.png
+    en: Harbin Institute of Technology · Second-year PhD student
+    zh: 哈尔滨工业大学 · 博士二年级
+    joint: true
   - name: Yicheng Gu
     name_zh: 顾奕成
     photo: yicheng-gu.png
@@ -36,12 +42,6 @@ interns:
   - name: Haozhen Hou
     name_zh: 侯皓铮
     photo: haozhen-hou.png
-    en: Harbin Institute of Technology · First-year PhD student
-    zh: 哈尔滨工业大学 · 博士一年级
-    joint: true
-  - name: Kaifeng Liu
-    name_zh: 刘凯峰
-    photo: kaifeng-liu.png
     en: Harbin Institute of Technology · First-year PhD student
     zh: 哈尔滨工业大学 · 博士一年级
     joint: true

@@ -1,0 +1,206 @@
+- month: 2026-12
+  focus: TPAMI
+  en: One paper accepted by TPAMI.
+  zh: 1 篇论文获 TPAMI 录用。
+
+- month: 2026-12
+  focus: ICLR 2027
+  en: Four papers accepted at ICLR 2027.
+  zh: 4 篇论文获 ICLR 2027 录用。
+
+- month: 2026-10
+  focus: Meta Expert
+  en: Meta Expert shares experts across layers to reduce storage and retrieval costs.
+  zh: Meta Expert 通过跨层共享专家，降低混合专家模型的存储和检索开销。
+  paper: https://arxiv.org/abs/2610.27598
+
+- month: 2026-10
+  focus: Sage-A1.5
+  en: Sage-A1.5 combines agents’ skills to explore scientific questions.
+  zh: Sage-A1.5 通过组合智能体的多种能力，探索科学问题。
+  project: https://alpha-innovator.github.io/Sage-A1.5/#capabilities
+  paper: https://arxiv.org/abs/2610.28578
+
+- month: 2026-09
+  focus: TPAMI
+  en: One paper accepted by TPAMI.
+  zh: 1 篇论文获 TPAMI 录用。
+
+- month: 2026-09
+  focus: ARCHE
+  en: ARCHE proposes and tests hypotheses about chemical reaction mechanisms.
+  zh: ARCHE 自主提出并验证化学反应机理假设。
+  project: https://github.com/JetAstra/Arche-Harness
+  paper: https://arxiv.org/abs/2609.11147
+
+- month: 2026-09
+  focus: NCP-ArchPreview
+  en: NCP-ArchPreview explores language modeling through next-concept prediction.
+  zh: NCP-ArchPreview 探索通过预测下一个概念进行语言建模。
+  project: https://huggingface.co/collections/ArchSpace-Collection/ncp-archpreview
+  paper: https://arxiv.org/abs/2609.10715
+
+- month: 2026-08
+  focus: EMNLP 2026
+  en: EMNLP 2026 accepted three papers, including one in Findings.
+  zh: 3 篇论文获 EMNLP 2026 录用，其中 1 篇为 Findings。
+
+- month: 2026-08
+  focus: Intern-S2-Mobius
+  en: Intern-S2-Mobius separates knowledge from reasoning in a foundation model.
+  zh: 发布 Intern-S2-Mobius，探索知识与推理的解耦。
+  project: https://huggingface.co/internlm/Intern-S2-Mobius
+  paper: https://arxiv.org/abs/2608.14290
+
+- month: 2026-05
+  focus: COLM 2026
+  en: COLM 2026 accepted one paper.
+  zh: 1 篇论文获 COLM 2026 录用。
+
+- month: 2026-04
+  focus: ACL 2026
+  en: ACL 2026 accepted seven papers, including two in Findings.
+  zh: 7 篇论文获 ACL 2026 录用，其中 2 篇为 Findings。
+
+- month: 2026-03
+  focus: Intern-S1-Pro
+  en: We released Intern-S1-Pro, a trillion-parameter multimodal model for science.
+  zh: 发布万亿参数科学多模态基础模型 Intern-S1-Pro。
+  project: https://huggingface.co/internlm/Intern-S1-Pro
+  paper: https://arxiv.org/abs/2603.25040
+
+- month: 2026-02
+  focus: CVPR 2026
+  en: CVPR 2026 accepted one paper.
+  zh: 1 篇论文获 CVPR 2026 录用。
+
+- month: 2026-01
+  focus: ICLR 2026
+  en: ICLR 2026 accepted four papers.
+  zh: 4 篇论文获 ICLR 2026 录用。
+
+- month: 2025-11
+  focus: AAAI 2026
+  en: AAAI 2026 accepted two papers.
+  zh: 2 篇论文获 AAAI 2026 录用。
+
+- month: 2025-11
+  focus: Nirvana
+  en: We released Nirvana, a generalist model with task-aware memory.
+  zh: 发布具有任务感知记忆的通专模型 Nirvana。
+  project: https://github.com/JetAstra/Nirvana
+  paper: https://arxiv.org/abs/2510.26083
+
+- month: 2025-09
+  focus: ScaleCUA
+  en: ScaleCUA trains open-source computer agents on cross-platform data.
+  zh: 发布 ScaleCUA，利用跨平台数据训练开源计算机智能体。
+  project: https://github.com/OpenGVLab/ScaleCUA
+  paper: https://arxiv.org/abs/2509.15221
+
+- month: 2025-09
+  focus: NeurIPS 2025
+  en: NeurIPS 2025 accepted three papers.
+  zh: 3 篇论文获 NeurIPS 2025 录用。
+
+- month: 2025-09
+  en: Our survey reviews reinforcement learning for large reasoning models.
+  zh: 发布大推理模型强化学习综述。
+  paper: https://arxiv.org/abs/2509.08827
+
+- month: 2025-08
+  focus: InternVL3.5
+  en: We released InternVL3.5, an open-source multimodal model.
+  zh: 开源多模态模型 InternVL3.5。
+  project: https://github.com/OpenGVLab/InternVL
+  paper: https://arxiv.org/abs/2508.18265
+
+- month: 2025-08
+  focus: EMNLP 2025
+  en: EMNLP 2025 accepted one paper.
+  zh: 1 篇论文获 EMNLP 2025 录用。
+
+- month: 2025-08
+  focus: SDAR
+  en: We released SDAR in four sizes, from 1.7B to 30B parameters.
+  zh: 发布 SDAR 系列扩散语言模型，涵盖 1.7B、4B、8B 和 30B 四种规模。
+  project: https://github.com/JetAstra/SDAR
+  paper: https://arxiv.org/abs/2510.06303
+
+- month: 2025-07
+  focus: ACM MM 2025
+  en: ACM MM 2025 accepted one paper.
+  zh: 1 篇论文获 ACM MM 2025 录用。
+
+- month: 2025-06
+  focus: MARTI
+  en: We released MARTI for multi-agent reinforcement learning and inference.
+  zh: 开源多智能体强化学习与推理框架 MARTI。
+  project: https://github.com/TsinghuaC3I/MARTI
+
+- month: 2025-06
+  focus: ScienceBoard
+  en: ScienceBoard evaluates multimodal agents in scientific workflows.
+  zh: 发布 ScienceBoard，评测多模态智能体在真实科研工作流中的表现。
+  project: https://qiushisun.github.io/ScienceBoard-Home/
+
+- month: 2025-05
+  focus: ACL 2025
+  en: ACL 2025 accepted three papers, including one oral presentation with a panel invitation.
+  zh: 3 篇论文获 ACL 2025 录用，其中 1 篇获口头报告及圆桌讨论邀请。
+
+- month: 2025-04
+  focus: ICML 2025
+  en: ICML 2025 accepted one paper.
+  zh: 1 篇论文获 ICML 2025 录用。
+
+- month: 2025-02
+  focus: CVPR 2025
+  en: CVPR 2025 selected one paper as a Highlight (top 2.5%).
+  zh: 1 篇论文入选 CVPR 2025 Highlight（前 2.5%）。
+
+- month: 2025-02
+  en: Can a 1B model outperform a 405B model with more compute at inference time?
+  zh: 增加推理计算量后，1B 模型能否超越 405B 模型？
+  project: https://github.com/RyanLiu112/compute-optimal-tts
+
+- month: 2025-01
+  en: Two papers were accepted across ICLR 2025 and TCSVT 2025.
+  zh: 共 2 篇论文获 ICLR 2025 和 TCSVT 录用。
+
+- month: 2024-12
+  focus: AAAI 2025
+  en: AAAI 2025 accepted two papers, including one oral presentation.
+  zh: 2 篇论文获 AAAI 2025 录用，其中 1 篇为口头报告。
+
+- month: 2024-10
+  focus: NeurIPS 2024
+  en: NeurIPS 2024 accepted four papers, including one in the Datasets and Benchmarks track.
+  zh: 4 篇论文获 NeurIPS 2024 录用，其中 1 篇来自数据集与基准评测方向。
+
+- month: 2024-09
+  focus: EMNLP 2024
+  en: EMNLP 2024 accepted two papers, including one in Findings.
+  zh: 2 篇论文获 EMNLP 2024 录用，其中 1 篇为 Findings。
+
+- month: 2024-07
+  en: Two papers were accepted across COLM 2024 and ACM MM 2024.
+  zh: 共 2 篇论文获 COLM 2024 和 ACM MM 2024 录用。
+
+- month: 2024-05
+  focus: ACL 2024
+  en: ACL 2024 accepted two papers, including one in Findings.
+  zh: 2 篇论文获 ACL 2024 录用，其中 1 篇为 Findings。
+
+- month: 2024-02
+  en: Two papers were accepted across CVPR 2024 and SPL 2024.
+  zh: 共 2 篇论文获 CVPR 2024 和 SPL 录用。
+
+- month: 2023-10
+  focus: NAACL 2024
+  en: NAACL 2024 accepted two papers, including an oral presentation.
+  zh: 2 篇论文获 NAACL 2024 录用，含口头报告。
+
+- month: 2023-08
+  en: Two papers were accepted across NeurIPS 2023 and TNNLS 2023.
+  zh: 共 2 篇论文获 NeurIPS 2023 和 TNNLS 录用。

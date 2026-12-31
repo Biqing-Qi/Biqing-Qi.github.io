@@ -1,0 +1,696 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8faf6">
+  <title>{{ page.title | escape }} | Shanghai AI Lab &amp; HKU</title>
+  <meta name="description" content="{{ page.excerpt | escape }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.excerpt | escape }}">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="https://biqing-qi.github.io/assets/qi/biqing-qi.jpg">
+  <meta property="og:url" content="https://biqing-qi.github.io/">
+  <link rel="canonical" href="https://biqing-qi.github.io/">
+  <link rel="icon" href="assets/qi/seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/qi/style.css">
+  <script>
+    try {
+      if (localStorage.getItem('biqing.motion') === 'off') document.documentElement.classList.add('still');
+      if (localStorage.getItem("biqing.lang") === "zh") document.documentElement.lang = "zh"; } catch (_) {}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Biqing Qi","alternateName":"齐弼卿","url":"https://biqing-qi.github.io/","image":"https://biqing-qi.github.io/assets/qi/biqing-qi.jpg","sameAs":["https://github.com/Biqing-Qi","https://scholar.google.com/citations?user=KQ5dLfYAAAAJ"],"affiliation":[{"@type":"Organization","name":"Shanghai Artificial Intelligence Laboratory"},{"@type":"Organization","name":"The University of Hong Kong"}]}
+  </script>
+</head>
+<body>
+{% assign vision = "Efficient Closed-Loop AI for AI" %}
+{% assign scholar = 'https://scholar.google.com/citations?user=KQ5dLfYAAAAJ' %}
+{% assign github = 'https://github.com/Biqing-Qi' %}
+{% assign xhs = site.author.xiaohongshu | default: 'https://www.xiaohongshu.com/user/profile/583a400e7fc5b869b7a71cfc' %}
+{% assign mail = 'qibiqing7@gmail.com' %}
+<svg class="icons" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-plan" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="5" rx="1.3"/><path d="M12 7.5v4.3m-7.5 3.7v-2A1.5 1.5 0 0 1 6 12h12a1.5 1.5 0 0 1 1.5 1.5v2M12 12v3.5"/><circle cx="4.5" cy="18" r="2.4"/><circle cx="12" cy="18" r="2.4"/><circle cx="19.5" cy="18" r="2.4"/></symbol>
+  <symbol id="i-lab" viewBox="0 0 24 24"><path d="M8 3h8M10 3v6l-6 9q-1.6 3 2 3h12q3.6 0 2-3l-6-9V3M7 14q2-1 5 0t5 0"/><circle cx="11" cy="17" r=".5"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 8V4h4m10 0h4v4m0 8v4h-4M7 20H3v-4m0-3h5l3-6 3 10 2.5-4H21"/></symbol>
+  <symbol id="i-report" viewBox="0 0 24 24"><path d="m8.5 12.2 2.7 2.7 5-5.7M4 13a8.5 8.5 0 1 0 .8-5M4.5 3v5h5"/></symbol>
+  <symbol id="i-bonds" viewBox="0 0 24 24"><path d="m5 8 6-3m4 1 3 3m1 5-3 4m-4 1-6-4m1-3 6 5"/><circle cx="4" cy="11" r="3"/><circle cx="13" cy="4" r="2.25"/><circle cx="20" cy="11.5" r="2.25"/><circle cx="14" cy="19" r="2.75"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3.5 4v6h6M4 10A8.4 8.4 0 1 1 5 17"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="7.5" r="3.65"/><path d="M2 20v-1.5c0-3.6 3.3-5.3 7-5.3s7 1.7 7 5.3V20H2zM16 4a3.55 3.55 0 0 1 0 7m2 2.6c2.4.6 4 2.1 4 4.8V20h-3"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5Z" stroke-width="1" fill="currentColor"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.25" y="4.5" width="19.5" height="15" rx="2"/><path d="m3.25 6 8.75 7 8.75-7"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5z" fill="currentColor" stroke-width="1"/><path d="M5.3 12.7v4.4q6.7 5.4 13.4 0v-4.4L12 15.8Z" fill="currentColor" stroke="none"/><path d="M22 9v7"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5C5.64.5.5 5.68.5 12.05c0 5.12 3.29 9.45 7.86 10.98.58.1.79-.25.79-.55 0-.27-.01-1.19-.02-2.15-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.69 1.26 3.35.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.71 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.44-2.69 5.42-5.25 5.7.42.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55a11.57 11.57 0 0 0 7.82-10.98C23.5 5.68 18.35.5 12 .5Z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-paper" viewBox="0 0 24 24"><path d="M13 2H5v20h14V8zM13 2v6h6M8.5 12.5h7m-7 4h5"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></symbol>
+  <symbol id="i-xhs" viewBox="0 0 24 24"><rect x="1.25" y="1.25" width="21.5" height="21.5" rx="6.5" fill="#df3045" stroke="none"/><path stroke="white" stroke-width="1.6" d="M12 8C10 6.6 8 6.3 5.5 6.7V16c2.3-.4 4.6-.1 6.5 1.4 1.9-1.5 4.2-1.8 6.5-1.4V6.7C16 6.3 14 6.6 12 8v9.2"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+</svg>
+{% assign sdar_url = site.data.qi_sdar2.project %}
+{% capture sdar_logo %}<img src="assets/qi/demos/sdar-mark.svg" alt="" width="38" height="29">{% endcapture %}
+{% capture icon_paper %}<svg class="icon" aria-hidden="true"><use href="#i-paper"/></svg>{% endcapture %}
+{% capture icon_code %}<svg class="icon" aria-hidden="true"><use href="#i-git"/></svg>{% endcapture %}
+{% capture cover_control %}
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path class="hold" d="M6 5h4v14H6zM14 5h4v14h-4z"/>
+            <path class="resume" d="M7 4v16l13-8z"/>
+          </svg>
+{% endcapture %}
+{% assign sample_words = 'complex tasks in parallel' | split: ' ' %}
+{% capture decode_field %}
+          <div class="cube"><canvas width="1100" height="450" aria-hidden="true"></canvas></div>
+          <span class="beam-stamp">SDAR2</span>
+          <div class="beam-words" lang="en">
+            {% for word in sample_words %}
+            <span class="beam-slot"><span class="beam-word">{{ word }}</span><small></small></span>
+            {% endfor %}
+          </div>
+{% endcapture %}
+{% capture decoding_rows %}
+        {% for mode in (1..2) %}
+          <div class="decoder {% if mode == 2 %}accelerated{% endif %}">
+            <div class="model-name">
+              {% if mode == 1 %}<span class="en">Standard<span class="expanded-text"> decoding</span></span><span class="zh">常规解码</span>
+              {% else %}<span class="en">SDAR2<span class="expanded-text"> with causal sampling</span></span><span class="zh">SDAR2<span class="expanded-text"> 因果采样</span></span>{% endif %}
+              <b class="passes"></b>
+            </div>
+            <div class="tokens" lang="en">
+              {% for word in sample_words %}<span class="token"><span>{{ word }}</span></span>{% endfor %}
+            </div>
+            <div class="pass-line" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+        {% endfor %}
+{% endcapture %}
+{% capture external %}<svg aria-hidden="true" class="icon small"><use href="#i-external"/></svg>{% endcapture %}
+{% capture chevron %}<svg aria-hidden="true" class="icon"><use href="#i-down"/></svg>{% endcapture %}
+{% capture read_paper %}<span class="en">Paper</span><span class="zh">论文</span>{% endcapture %}
+{% capture view_code %}<span class="en">Code</span><span class="zh">代码</span>{% endcapture %}
+{% capture project %}<span class="en">Project</span><span class="zh">项目</span>{% endcapture %}
+{% capture team_link %}<a class="team-home" href="https://github.com/JetAstra" target="_blank" rel="noopener noreferrer" aria-label="JetAstra team on GitHub" data-zh="JetAstra 团队 GitHub 主页" title="JetAstra · GitHub"><svg class="icon" aria-hidden="true"><use href="#i-team"/></svg>JetAstra</a>{% endcapture %}
+{% capture xhs_link %}<a href="{{ xhs | escape }}" class="xhs" target="_blank" rel="noopener noreferrer" aria-label="Xiaohongshu · 小红书"><svg class="icon" aria-hidden="true"><use href="#i-xhs"/></svg><span class="en xhs-en">Xiaohongshu</span><span lang="zh" class="xhs-zh">小红书</span></a>{% endcapture %}
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="zh">跳至正文</span></a>
+<header class="bar">
+  <div class="wrap bar-inner">
+    <a href="#about-me" class="wordmark"><img src="assets/qi/seal.svg" width="34" height="34" alt="">Biqing Qi<span lang="zh" class="motto">上善若水</span></a>
+    <nav id="menu" aria-label="Main" data-zh="主导航">
+      <a href="#about-me" aria-current="location"><span class="en">About</span><span class="zh">关于我</span></a>
+      <a href="#research"><span class="en">Research</span><span class="zh">研究</span></a>
+      <a href="#-news"><span class="en">News</span><span class="zh">动态</span></a>
+      <a href="#-publications"><span class="en">Publications</span><span class="zh">论文</span></a>
+      <a href="#-teams"><span class="en">Team</span><span class="zh">团队</span></a>
+      <a href="#-projects"><span class="en">Projects</span><span class="zh">项目</span></a>
+    </nav>
+    <button type="button" class="language enhanced" id="language">
+      <svg aria-hidden="true" class="icon"><use href="#i-globe"/></svg><span class="en" lang="zh">中文</span><span class="zh" lang="en">English</span>
+    </button>
+    <button type="button" aria-expanded="false" aria-controls="menu" class="menu-trigger" aria-label="Menu" data-zh="导航菜单">
+      <svg aria-hidden="true" class="icon"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="about-me" aria-labelledby="intro-title">
+  <div class="terrain" aria-hidden="true"><canvas></canvas></div>
+  <div class="wrap intro">
+    <h1 id="intro-title"><span class="roman" lang="en">Biqing Qi</span><span class="han" lang="zh">齐弼卿</span></h1>
+    <div class="positions">
+      <p class="en"><a href="https://www.shlab.org.cn/">Shanghai AI Lab</a> <span aria-hidden="true">·</span> <a href="https://www.hku.hk/">The University of Hong Kong</a></p>
+      <p class="zh"><a href="https://www.shlab.org.cn/">上海人工智能实验室</a> <span aria-hidden="true">·</span> <a href="https://www.hku.hk/">香港大学</a></p>
+    </div>
+    <div class="statement">
+      <p><span class="en">My research focuses on <strong>Diffusion Language Models</strong> for <strong>Lifelong Learning</strong>, guided by the vision of <strong class="vision">{{ vision }}</strong>.</span><span class="zh">我研究<strong>扩散语言模型</strong>及其驱动的<strong>终身学习</strong>系统，致力于构建<span class="phrase">高效闭环</span>、<span class="phrase">持续自我提升</span>的人工智能。</span>
+      <a class="bio-link" href="#bio"><span class="en">Full bio</span><span class="zh">详细介绍</span>{{ external }}</a></p>
+    </div>
+    <div class="contacts">
+      <a class="primary" href="mailto:{{ mail }}"><svg aria-hidden="true" class="icon"><use href="#i-mail"/></svg><span class="en">Email</span><span class="zh">发邮件</span></a>
+      <a href="{{ scholar }}" aria-label="Google Scholar" data-zh="谷歌学术"><svg aria-hidden="true" class="icon cap"><use href="#i-cap"/></svg><span class="en"><span class="google">Google </span>Scholar</span><span class="zh">谷歌学术</span></a>
+      <a href="{{ github }}"><svg aria-hidden="true" class="icon"><use href="#i-git"/></svg>GitHub</a>
+      {{ team_link }}{{ xhs_link }}
+    </div>
+    <div class="portrait"><img src="assets/qi/biqing-qi.jpg" alt="Biqing Qi · 齐弼卿" fetchpriority="high" width="1254" height="1254"></div>
+  </div>
+  <button class="motion-control enhanced" hidden type="button" aria-label="Pause animation" title="Pause animation">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path class="pause" d="M6.5 5h3.6v14H6.5zm7.4 0h3.6v14h-3.6z"/><path class="play" d="M7 4.5v15L19 12z"/></svg>
+  </button>
+</section>
+<section class="wrap block highlights" id="research" aria-labelledby="r-title">
+  <div class="section-head">
+    <h2 id="r-title"><span class="en">Selected research</span><span class="zh">代表性研究</span></h2>
+    <a class="more" href="#-publications"><span class="en">All publications</span><span class="zh">浏览论文</span><svg class="icon turn" aria-hidden="true"><use href="#i-up"/></svg></a>
+  </div>
+  <div class="features">
+  {% for work in site.data.qi_features %}
+    {% assign companion = nil %}
+    {% if work.companion %}
+      {% for item in site.data.qi_papers %}{% if item.id == work.companion %}{% assign companion = item %}{% break %}{% endif %}{% endfor %}
+    {% endif %}
+    {% for paper in site.data.qi_papers %}{% if paper.id == work.id %}
+    <article class="feature {{ work.image }}" id="{{ work.image }}" aria-labelledby="{{ work.image }}-title">
+      {% if work.image == 'sdar' %}
+      <div class="research-art decoding-art" id="sdar2">
+        <a class="live-decoding" href="{{ sdar_url }}#sampler" data-demo="decode" aria-label="Explore parallel decoding and an illustrated self-correction example." data-zh="查看并行解码与自我纠错示意。">
+          <div class="beam-field mini-board" aria-hidden="true">
+            {{ decode_field }}
+            <div class="beam-title"><span class="en">Parallel decoding</span><span class="zh">并行解码</span></div>
+            <div class="repair-heading"><span class="en">Self-correction</span><span class="zh">自我纠错</span></div>
+            <div class="repair-outcome"></div>
+            <div class="beam-summary">
+              <span class="en">1 forward pass</span><span class="zh">1 次前向计算</span>
+              <svg viewBox="0 0 28 12"><path d="M1 6H26M21 1L26 6L21 11"/></svg>
+              <span class="en">4 tokens</span><span class="zh">4 个词元</span>
+            </div>
+          </div>
+          <svg class="icon enlarge" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <button type="button" class="cover-play enhanced" aria-label="Pause parallel decoding">
+          {{ cover_control }}
+        </button>
+        <noscript><a href="{{ sdar_url }}#sampler"><img src="assets/qi/sdar-preview.png" width="1092" height="448" alt="SDAR2 · Parallel decoding"></a></noscript>
+      </div>
+      {% else %}
+      <div class="research-art agents-art" id="reaction-demo">
+        <a class="live-chemistry" href="{{ sdar_url }}#chem" aria-label="Explore agent collaboration on mechanism validation, discovery and a solar cell design concept" data-zh="查看多智能体协同完成机理验证、机理发现与有机光伏材料设计示意">
+          <div class="lab-mini-model" aria-hidden="true">
+            <span class="lab-stamp"></span>
+            <canvas width="600" height="380"></canvas>
+            <span class="lab-mini-name"></span>
+          </div>
+          <div class="lab-mini-team" aria-hidden="true">
+            <div class="lab-mini-heading"><span class="en">AI agent team</span><span class="zh">多智能体协作</span></div>
+          <div class="agent-network" aria-hidden="true">
+            <svg class="agent-links" viewBox="0 0 200 110" preserveAspectRatio="none" fill="none">
+              <path d="M100 20 Q45 8 35 73"/><path d="M100 20 Q155 8 165 73"/>
+              <path d="M35 73 Q100 44 165 73"/><path d="M35 73 Q100 92 165 73"/>
+              <circle r="3"/><circle r="3"/><circle r="3"/><circle r="3"/>
+            </svg>
+            {% assign roles = "plan,lab,scan" | split: "," %}
+            {% for role in roles %}
+            <div class="lab-mini-step"><span class="lab-icon"><svg class="icon"><use href="#i-{{ role }}"/></svg></span><b></b></div>
+            {% endfor %}
+          </div>
+            <div class="lab-mini-result"></div>
+          </div>
+          <svg class="icon enlarge" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <button type="button" class="cover-play enhanced" aria-label="Pause the AI agent workflow">{{ cover_control }}</button>
+        <noscript><a href="{{ sdar_url }}#chem"><img src="assets/qi/marti-arche.png" width="1092" height="448" alt="MARTI-ARCHE · Agent collaboration on an organic solar cell concept"></a></noscript>
+      </div>
+      {% endif %}
+      <div class="feature-title">
+        <h3 id="{{ work.image }}-title">{{ work.name }}</h3>
+        <span>{{ paper.venue }}{% if companion %} · {{ companion.venue }}{% endif %}</span>
+      </div>
+      <p class="en">{{ work.en | escape }}</p><p class="zh">{{ work.zh | escape }}</p>
+      <div class="resources">
+        {% if companion %}
+        <div class="paper-pair">
+          <a href="{{ paper.url | escape }}" aria-label="MARTI paper" data-zh="MARTI 论文">{{ icon_paper }}MARTI <span class="en">paper</span><span class="zh">论文</span></a>
+          <a href="{{ paper.code | escape }}" aria-label="MARTI code on GitHub" data-zh="MARTI 代码">{{ icon_code }}{{ view_code }}</a>
+        </div>
+        <div class="paper-pair">
+          <a href="{{ companion.url | escape }}" aria-label="ARCHE paper" data-zh="ARCHE 论文">{{ icon_paper }}ARCHE <span class="en">paper</span><span class="zh">论文</span></a>
+          <a href="{{ companion.code | escape }}" aria-label="ARCHE code on GitHub" data-zh="ARCHE 代码">{{ icon_code }}{{ view_code }}</a>
+        </div>
+        <a class="lab-link" href="{{ sdar_url }}#chem" data-lab-open><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span class="en">Demos</span><span class="zh">演示</span></a>
+        {% else %}
+        <a href="{{ paper.url | escape }}">{{ icon_paper }}{{ read_paper }}</a>
+        <a href="{{ paper.code | escape }}">{{ icon_code }}{{ view_code }}</a>
+        <a href="{{ sdar_url }}" target="_blank" rel="noopener">SDAR2 {{ external }}</a>
+        <a class="sdar-demos" href="{{ sdar_url }}#cases" data-demo="decode"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span class="en">Demos</span><span class="zh">演示</span></a>
+        {% endif %}
+      </div>
+    </article>
+    {% break %}{% endif %}{% endfor %}
+  {% endfor %}
+  </div>
+</section>
+<section class="block wrap news" id="-news" aria-labelledby="n-title">
+  <div class="section-head">
+    <h2 id="n-title"><span class="en">News</span><span class="zh">研究动态</span></h2>
+    <div class="years enhanced" role="group" aria-label="Filter news by year" data-zh="按年份筛选动态">
+      <button type="button" data-year="latest" aria-pressed="true" aria-controls="news-list"><span class="en">Latest</span><span class="zh">近期</span></button>
+      {% assign last_year = '' %}
+      {% for item in site.data.qi_news %}
+        {% assign year = item.month | slice: 0,4 %}
+        {% if year != last_year %}<button type="button" data-year="{{ year }}" aria-pressed="false" aria-controls="news-list">{{ year }}</button>{% endif %}
+        {% assign last_year = year %}
+      {% endfor %}
+    </div>
+    <button type="button" class="more enhanced" id="news-toggle" aria-expanded="false" aria-controls="news-list">
+      <span class="closed"><span class="en">All news</span><span class="zh">全部动态</span> ({{ site.data.qi_news | size }})</span>
+      <span class="opened"><span class="en">Recent only</span><span class="zh">仅看近期</span></span>{{ chevron }}
+    </button>
+  </div>
+  <output id="news-status" class="sr-only" aria-live="polite"></output>
+  <div id="news-list">
+    {% assign months = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec' | split: ' ' %}
+    {% assign last_month = '' %}
+    {% for item in site.data.qi_news %}
+      {% if item.month != last_month %}
+        {% unless forloop.first %}</ol></div>{% endunless %}
+        {% assign number = item.month | slice: 5,2 | plus: 0 %}
+        {% assign idx = number | minus: 1 %}
+        {% assign year = item.month | slice: 0,4 %}
+        <div class="month{% if forloop.first %} lead-month{% endif %}">
+          {% if forloop.first %}<svg class="news-scene" viewBox="0 0 460 138" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="sunlight" x2="0" y2="1">
+      <stop stop-color="#d45a37"/><stop offset="1" stop-color="#eea776"/>
+    </linearGradient>
+    <linearGradient id="mist" x2="0" y2="1">
+      <stop stop-color="currentColor" stop-opacity=".48"/><stop offset="1" stop-color="currentColor" stop-opacity=".06"/>
+    </linearGradient>
+    <path id="ridge-line" d="M0 135 Q30 127 67 129 C114 133 144 107 170 109 S210 127 246 111 C288 94 293 80 329 84 S391 124 467 81"/>
+    <g id="ridge-lines" fill="none" stroke="currentColor" stroke-width=".65">
+      <use href="#ridge-line"/><use href="#ridge-line" y="3"/><use href="#ridge-line" y="6"/><use href="#ridge-line" y="9"/>
+    </g>
+  </defs>
+  <g class="sun">
+    <circle cx="300" cy="49" r="22" fill="url(#sunlight)"/>
+    <circle cx="300" cy="49" r="28" fill="none" stroke="#db7955" stroke-width=".55" opacity=".5"/>
+  </g>
+  <g class="geese" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M201 42q5-1 8 2 2-6 9-8m-35 19q5-1 7 2 1-4 6-6m28-2q4 0 5 2 1-4 5-5"/>
+  </g>
+  <g class="far-hills">
+    <path fill="url(#mist)" opacity=".49" d="M70 119q57-9 79-23l28-10q41-26 67-21c12 1 23-7 33-6s18 10 29 8c24-2 47-47 72-45 11 0 17 12 31 9l26-11 36 8v122H70Z"/>
+    <path fill="url(#mist)" opacity=".76" d="M43 130c56-17 72-10 103-27 28-9 42-27 63-25 15 1 19 16 34 14 21-2 29-27 63-22s36-4 60-16c20-10 24 0 45-9l35-15q13-9 27-3v123H43Z"/>
+    <path fill="url(#mist)" d="M52 137c51-9 98-31 129-39 29-8 38-3 59-1 57 7 70-49 110-38s64 15 120-7v98H52Z"/>
+    <path d="M53 127C125 110 157 86 189 93s64 28 114 5 62-24 84-32S433 39 470 42v108H53Z" fill="currentColor" opacity=".14"/>
+  </g>
+  <g class="near-hills">
+    <path d="M8 142C82 138 143 95 177 106s48 24 98 0c41-22 68-34 99-25 48 12 70-18 97-17v90H8Z" fill="currentColor" opacity=".19"/>
+    <g opacity=".46">
+      <use href="#ridge-lines"/><use href="#ridge-lines" transform="translate(-4 12)"/><use href="#ridge-lines" transform="translate(-9 24)"/><use href="#ridge-lines" transform="translate(-14 36)"/><use href="#ridge-lines" transform="translate(-19 48)"/>
+    </g>
+    <path d="M184 143c36-10 79-5 124-22 70-27 105-76 169-58v87H184Z" fill="currentColor" opacity=".43"/>
+    <path d="M261 145c68-21 74-31 111-40 40-10 64-40 100-32v77H261Z" fill="currentColor" opacity=".49"/>
+  </g>
+</svg>
+{% endif %}
+          <time datetime="{{ item.month }}" id="m-{{ item.month }}"><span class="en">{{ months[idx] }}</span><span class="zh">{{ number }}月</span><span class="news-year">{{ year }}</span></time>
+          <ol aria-labelledby="m-{{ item.month }}">
+      {% endif %}
+      {% assign focus = item.focus | escape %}
+      {% capture emphasized %}<strong>{{ focus }}</strong>{% endcapture %}
+      <li>
+        <p>{% if item.focus %}<span class="en">{{ item.en | escape | replace: focus,emphasized }}</span><span class="zh">{{ item.zh | escape | replace: focus,emphasized }}</span>{% else %}<span class="en">{{ item.en | escape }}</span><span class="zh">{{ item.zh | escape }}</span>{% endif %}</p>
+        {% if item.paper or item.project %}<div class="news-links">
+          {% if item.paper %}<a href="{{ item.paper | escape }}">{{ read_paper }}{{ external }}</a>{% endif %}
+          {% if item.project %}<a href="{{ item.project | escape }}">{{ project }}{{ external }}</a>{% endif %}
+        </div>{% endif %}
+      </li>
+      {% if forloop.last %}</ol></div>{% endif %}
+      {% assign last_month = item.month %}
+    {% endfor %}
+  </div>
+  <button type="button" class="collapse enhanced" id="news-close" hidden><span class="en">Back to latest</span><span class="zh">返回近期动态</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+</section>
+<section class="block wrap papers" id="-publications" aria-labelledby="p-title">
+  <div class="section-head">
+    <h2 id="p-title"><span class="en">Publications</span><span class="zh">学术论文</span></h2>
+    <a class="more" href="{{ scholar }}">Google Scholar {{ external }}</a>
+  </div>
+  <div class="controls enhanced">
+    <div class="topics" role="group" aria-label="Research topic" data-zh="研究方向">
+      <button type="button" data-topic="all" aria-pressed="true"><span class="en">All</span><span class="zh">全部</span></button>
+      <button type="button" data-topic="diffusion" aria-pressed="false"><span class="en">Diffusion Language Models</span><span class="zh">扩散语言模型</span></button>
+      <button type="button" data-topic="agents" aria-pressed="false"><span class="en">Lifelong Learning Agents &amp; Applications</span><span class="zh">终身学习智能体与应用</span></button>
+    </div>
+    <label class="search"><svg aria-hidden="true" class="icon"><use href="#i-search"/></svg><input type="search" id="search" aria-label="Search publications" data-zh="搜索论文" inputmode="search" autocomplete="off" placeholder="Title, author, venue or year"></label>
+  </div>
+  <div class="legend"><p><span class="en"><span class="phrase">* Equal contribution</span> &nbsp; <span class="phrase">† Corresponding author</span></span><span class="zh"><span class="phrase">* 同等贡献</span> &nbsp; <span class="phrase">† 通讯作者</span></span></p><output id="count" for="search" class="enhanced" aria-live="polite"></output></div>
+  <ol id="bibliography" class="bib">
+    <li id="related-heading" hidden><span class="en">Related work on model architecture and training</span><span class="zh">相关研究 · 模型架构与训练</span></li>
+    {% for paper in site.data.qi_papers %}
+    <li class="entry" data-topics="{{ paper.topics | escape }}" data-alias="{{ paper.alias | escape }} {{ paper.keywords | escape }}"{% if paper.related %} data-related="true"{% endif %} id="p-{{ paper.id }}">
+      {% if paper.figure %}
+      <a class="figure-link" href="{{ paper.figure | escape }}" aria-haspopup="dialog">
+        <span class="sr-only"><span class="en">Enlarge figure · </span><span class="zh">查看大图 · </span></span>
+        <img loading="lazy" decoding="async" src="{{ paper.thumbnail | default: paper.figure | escape }}"
+          alt="{{ paper.alt_en | default: paper.title | escape }}" data-alt-zh="{{ paper.alt_zh | default: paper.title | escape }}">
+        <span class="expand-mark" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+      </a>
+      {% endif %}
+      <div class="reference">
+        <div class="venue">{{ paper.venue | escape }}</div>
+        <h3 lang="en"><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+        {% capture authors %}{{ paper.authors | escape | replace: 'Biqing Qi', '<strong>Biqing Qi</strong>' }}{% endcapture %}
+        {% assign authorlist = paper.authors | split: ', ' %}
+        {% if authorlist.size > 11 %}
+        <details class="authors">
+          <summary><span lang="en">{{ authorlist.first | escape }}, …, <strong>Biqing Qi</strong>{% if paper.authors contains "Biqing Qi†" %}†{% endif %}{% assign tail = authorlist | reverse %}{% unless tail[0] contains "Biqing Qi" %},{% unless tail[1] contains "Biqing Qi" %} …,{% endunless %} {{ tail[0] | escape }}{% endunless %}</span>
+            <span class="author-control"><span class="closed"><span class="en">All authors</span><span class="zh">全部作者</span> ({{ authorlist.size }})</span><span class="opened"><span class="en">Fewer authors</span><span class="zh">收起作者</span></span>{{ chevron }}</span>
+          </summary>
+          <p lang="en">{{ authors }}</p>
+        </details>
+        {% else %}<p class="authors" lang="en">{{ authors }}</p>{% endif %}
+        <div class="pub-links">
+          <a href="{{ paper.url | escape }}">{{ read_paper }}{{ external }}</a>
+          {% if paper.code %}<a href="{{ paper.code | escape }}">{{ view_code }}{{ external }}</a>{% endif %}
+          {% if paper.project %}<a href="{{ paper.project | escape }}">{{ project }}{{ external }}</a>{% endif %}
+          {% if paper.id == '2510.06303' %}<a href="{{ sdar_url }}" target="_blank" rel="noopener">SDAR2 {{ external }}</a>
+          <a data-demo="decode" href="{{ sdar_url }}#sampler"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span class="en">Demos</span><span class="zh">演示</span></a>{% endif %}
+          {% if paper.role == 'lead' %}<span class="role"><span class="en">Project lead</span><span class="zh">项目负责人</span></span>{% endif %}
+        </div>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+  <div id="no-papers" hidden>
+    <p><span class="en">No papers match this search.</span><span class="zh">没有符合条件的论文。</span></p>
+    <button type="button" class="more" id="clear"><span class="en">Clear filters</span><span class="zh">清除筛选</span></button>
+  </div>
+  <button type="button" class="collapse enhanced" id="papers-toggle" aria-controls="bibliography" aria-expanded="false">
+    <span class="closed"><span class="en">Show all</span><span class="zh">展开全部</span> <span id="match-total"></span> <span class="en">papers</span><span class="zh">篇论文</span></span>
+    <span class="opened"><span class="en">Show fewer papers</span><span class="zh">收起论文</span></span>{{ chevron }}
+  </button>
+</section>
+<section class="block wrap people" id="-teams" aria-labelledby="t-title">
+  <div class="section-head">
+    <h2 id="t-title"><span class="en">Team</span><span class="zh">研究团队</span></h2>
+    <a class="more" href="#contact"><span class="en">Get in touch</span><span class="zh">联系我</span><svg class="icon turn" aria-hidden="true"><use href="#i-up"/></svg></a>
+  </div>
+  {% assign team = site.data.qi_people %}
+  {% assign groups = 'members,interns' | split: ',' %}
+  {% for group in groups %}
+    {% if group == 'interns' %}
+    <details id="interns" class="fold" open>
+      <summary>
+        <span class="en">Interns</span><span class="zh">实习生</span>
+        <span class="number">{{ team.interns | size }}</span>
+        <span class="joint-key opened"><i aria-hidden="true">∗</i> <span class="en">Joint supervision</span><span class="zh">联合培养</span></span>
+        {{ chevron }}
+      </summary>
+    {% endif %}
+    <ul class="people-grid {{ group }}">
+      {% for person in team[group] %}
+      <li>
+        {% if person.photo %}<div class="team-portrait"><img loading="lazy" decoding="async" src="assets/qi/people/{{ person.photo | escape }}" alt="" width="80" height="80"></div>{% endif %}
+        <div class="team-label">
+          <h3><span lang="en">{{ person.name | escape }}</span>{% if person.name_zh %}<span lang="zh">{{ person.name_zh | escape }}</span>{% endif %}</h3>
+          {% assign enline = person.en | split: ' · ' %}
+          {% assign zhline = person.zh | split: ' · ' %}
+          <p><span class="en">{{ enline.first | escape }}</span><span class="zh">{{ zhline.first | escape }}</span></p>
+          <p><span class="en">{{ enline[1] | escape }}</span><span class="zh">{{ zhline[1] | escape }}</span>{% if person.joint %}<i aria-hidden="true">∗</i><span class="sr-only"><span class="en"> · Joint supervision</span><span class="zh"> · 联合培养</span></span>{% endif %}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% if group == 'interns' %}</details>{% endif %}
+  {% endfor %}
+  <details id="former-interns-and-visiting-students" class="fold">
+    <summary><span class="en">Former interns and visiting students</span><span class="zh">往届实习生与访问学生</span><span class="number">{{ team.alumni | size }}</span>{{ chevron }}</summary>
+    <p lang="en">{{ team.alumni | join: ', ' | escape }}</p>
+  </details>
+</section>
+<section class="block wrap projects" id="-projects" aria-labelledby="project-title">
+  <div class="section-head">
+    <h2 id="project-title"><span class="en">Research projects</span><span class="zh">科研项目</span></h2>
+  </div>
+  <ul>
+    {% for item in site.data.qi_projects %}
+    <li>
+      <div class="status">
+        {% if item.active %}<span class="ongoing"><span class="en">Ongoing</span><span class="zh">在研</span></span>
+        {% else %}<span><span class="en">Completed</span><span class="zh">已结题</span></span>{% endif %}
+      </div>
+      <div><h3><span class="en">{{ item.title | escape }}</span><span class="zh">{{ item.zh | escape }}</span></h3>
+        <p><span class="en">{{ item.grant | escape }} · Project lead</span><span class="zh">{{ item.grant_zh | escape }} · 项目负责人</span></p>
+      </div>
+      <div class="period">{{ item.dates }}<span>{{ item.funding }}</span></div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+<article class="wrap block biography" id="bio" aria-labelledby="bio-title">
+  <h2 id="bio-title"><span class="en">Biography</span><span class="zh">个人简介</span></h2>
+  <p class="bio-lede en">I study how diffusion language models can enable lifelong learning. Given a fixed budget for computation and interaction, how can an AI system turn feedback on one task into skills it can use on the next?</p>
+  <p class="bio-lede zh">我以扩散语言模型为基础，研究人工智能系统的终身学习。在计算资源和交互次数有限的条件下，AI 如何利用每次尝试得到的反馈，学会更好地解决新问题？</p>
+
+  <div class="learning-loop">
+    <h3 lang="en" id="loop-title">{{ vision }}</h3>
+    <ol aria-labelledby="loop-title">
+      <li><span class="en">Generate</span><span class="zh">生成</span></li>
+      <li><span class="en">Explore</span><span class="zh">探索</span></li>
+      <li><span class="en">Verify</span><span class="zh">验证</span></li>
+      <li><span class="en">Learn</span><span class="zh">学习</span></li>
+    </ol>
+    <span class="return-path" aria-hidden="true"></span>
+    <span class="sr-only en">Learning informs the next round of generation.</span>
+    <span class="sr-only zh">将学习结果用于下一轮生成。</span>
+  </div>
+
+  <h3><span class="en">Diffusion Language Models</span><span class="zh">扩散语言模型</span></h3>
+  <p class="en">In <a href="https://arxiv.org/abs/2510.06303">SDAR</a> and <a href="{{ sdar_url }}">SDAR2</a>, we combine autoregression and diffusion for efficient text generation. The model generates one block at a time and predicts multiple tokens within each block in parallel.</p>
+  <p class="zh">在 <a href="https://arxiv.org/abs/2510.06303">SDAR</a> 和 <a href="{{ sdar_url }}">SDAR2</a> 中，我们结合自回归与扩散建模，让模型按顺序生成文本块，在每个块内并行预测多个词元，提高生成效率。</p>
+
+  <h3><span class="en">Lifelong Learning Agents &amp; Applications</span><span class="zh">终身学习智能体与应用</span></h3>
+  <p class="en">My work on <a href="https://arxiv.org/abs/2403.02628">interactive continual learning</a> and <a href="https://arxiv.org/abs/2510.26083">Nirvana</a> explores how models retain and reuse knowledge. In <a href="https://openreview.net/pdf?id=E7jZqo0A50">MARTI</a>, we use reinforcement learning to train agents to reason together. In <a href="https://arxiv.org/abs/2609.11147">ARCHE</a>, agents use computational chemistry tools to test their proposed reaction mechanisms.</p>
+  <p class="zh">从<a href="https://arxiv.org/abs/2403.02628">交互式持续学习</a>到 <a href="https://arxiv.org/abs/2510.26083">Nirvana</a>，我关注模型如何积累和复用知识。在 <a href="https://openreview.net/pdf?id=E7jZqo0A50">MARTI</a> 中，我们用强化学习训练多个智能体协同推理。在 <a href="https://arxiv.org/abs/2609.11147">ARCHE</a> 中，智能体借助计算化学工具检验自己提出的反应机理假设。</p>
+
+  <h3><span class="en">Academic background</span><span class="zh">学术经历</span></h3>
+  <p class="en">I am a XingQi Researcher at Shanghai AI Lab and a Postdoctoral Fellow at the University of Hong Kong, where I work with Professor <a href="https://www.cs.hku.hk/index.php/people/academic-staff/mayi">Yi Ma</a>. I earned my PhD from Harbin Institute of Technology (<a href="https://aius.hit.edu.cn/12888/list.htm">AIUS</a>) through a joint program with Tsinghua University (<a href="https://c3i.ee.tsinghua.edu.cn/people/">C3I</a>). My advisors were Professors <a href="https://web.ee.tsinghua.edu.cn/zhoubowen/zh_CN/index.htm">Bowen Zhou</a> and <a href="https://homepage.hit.edu.cn/wuligang">Ligang Wu</a>.</p>
+  <p class="zh">我是上海人工智能实验室星启研究员、香港大学博士后研究员，合作导师为<a href="https://www.cs.hku.hk/index.php/people/academic-staff/mayi">马毅</a>教授。我在哈尔滨工业大学 <a href="https://aius.hit.edu.cn/12888/list.htm">AIUS 实验室</a>获得博士学位，由清华大学 <a href="https://c3i.ee.tsinghua.edu.cn/people/">C3I</a> 联合培养，师从<a href="https://web.ee.tsinghua.edu.cn/zhoubowen/zh_CN/index.htm">周伯文</a>教授和<a href="https://homepage.hit.edu.cn/wuligang">吴立刚</a>教授。</p>
+
+  <details class="bio-service">
+    <summary><span class="en">Research projects and academic service</span><span class="zh">科研项目与学术服务</span>{{ chevron }}</summary>
+    <div class="en">
+      <p>I have published over 60 papers, including work at NeurIPS, CVPR, ACL and in TPAMI. I have led national and Shanghai research projects, including work supported by the National Natural Science Foundation of China.</p>
+      <p>I serve on a technical team at the Chinese Academy of Engineering, the advisory committee for the national supply chain AI platform, and the Embodied Intelligence Committee of the Chinese Information Processing Society.</p>
+    </div>
+    <div class="zh">
+      <p>我在 NeurIPS、CVPR、ACL、TPAMI 等会议和期刊发表论文 60 余篇，主持国家重大课题、上海市重大课题和国家自然科学基金项目。</p>
+      <p>我担任中国工程院技术专班成员、国家供应链 AI 平台建设咨询委员会委员、中文信息学会具身智能专委会委员。</p>
+    </div>
+  </details>
+  <div class="bio-links">{{ team_link }}{{ xhs_link }}<a href="#contact" class="more"><span class="en">Contact for collaboration</span><span class="zh">学术合作与联系</span><svg class="icon turn" aria-hidden="true"><use href="#i-up"/></svg></a></div>
+</article>
+</main>
+<footer class="footer" id="contact" aria-labelledby="c-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="c-title"><span class="en">Contact</span><span class="zh">联系我</span></h2>
+      <a href="#about-me" class="more"><span class="en">Back to top</span><span class="zh">回到顶部</span><svg aria-hidden="true" class="icon"><use href="#i-up"/></svg></a>
+    </div>
+    <p class="en">For research collaborations, please reach out at either address.</p>
+    <p class="zh">欢迎通过以下任一邮箱与我讨论研究和学术合作。</p>
+    <address>
+      <a href="mailto:{{ mail }}">{{ mail }}</a>
+      <a href="mailto:qibiqing@pjlab.org.cn">qibiqing@pjlab.org.cn</a>
+    </address>
+    <div class="credit">
+      <span>© Biqing Qi · 齐弼卿</span>
+      <span class="credit-location"><span class="en">Shanghai, China</span><span class="zh">中国 · 上海</span></span>
+      <a id="visitors" class="visitor-stats" href="https://clustrmaps.com/site/1c0pk" target="_blank" rel="noopener noreferrer" data-map="https://www.clustrmaps.com/map_v2.png?d=ujpjNGmVrdWti53wqBuAxF7eHAjpY90xVVy6lWB7ZdI&amp;cl=ffffff">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-4m5 4V6m5 10V9"/></svg>
+        <span class="en">Visitor stats</span><span class="zh">访客统计</span>
+        <svg class="icon small" aria-hidden="true"><use href="#i-external"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+<dialog id="modal" aria-label="Biography" data-zh="个人简介">
+  <div class="modal-shell">
+    <button type="button" class="dismiss" aria-label="Close" data-zh="关闭"><svg aria-hidden="true" class="icon"><use href="#i-close"/></svg></button>
+    <figure hidden>
+      <figcaption lang="en"></figcaption>
+      <div class="diagram-stage">
+        <button type="button" class="zoom" aria-label="Zoom figure" data-zh="缩放论文插图" aria-pressed="false"><img alt=""></button>
+      </div>
+    </figure>
+  </div>
+</dialog>
+<dialog id="demo-viewer" aria-labelledby="demo-name">
+  <div class="demo-bar">
+    <h2 id="demo-name">{{ sdar_logo }}SDAR2</h2>
+    <div class="demo-select" role="group" aria-label="Select a demo" data-zh="选择演示">
+      <button type="button" data-switch="decode" data-source="{{ sdar_url }}#sampler" aria-pressed="true"><span class="en">Decoding</span><span class="zh">并行解码</span></button>
+      <button type="button" data-switch="correct" aria-pressed="false"><span class="en">Self-correction</span><span class="zh">自我纠错</span></button>
+      <button type="button" data-switch="chem" data-source="{{ sdar_url }}#chem" aria-pressed="false"><span class="en">Chemistry</span><span class="zh">反应路径</span></button>
+      <button type="button" data-switch="robot" data-source="{{ sdar_url }}#embodied" aria-pressed="false"><span class="en">Robotics</span><span class="zh">机械臂装配</span></button>
+    </div>
+    <button type="button" class="demo-exit" aria-label="Close demos" data-zh="关闭演示" autofocus><svg aria-hidden="true" class="icon"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="demo-body">
+    <section data-panel="decode" aria-labelledby="decode-title">
+      <h3 id="decode-title"><span class="en">Four tokens in one backbone pass</span><span class="zh"><span>一次主干网络前向计算，</span><span>确定四个词元</span></span></h3>
+      <p class="demo-note en">The causal sampler uses each chosen token to refine the next prediction. This four-token example shows how the scores change within a single pass. SDAR2 uses blocks of 32.</p>
+      <p class="demo-note zh">因果采样头根据已确定的词元更新后续预测。这里用 4 个词元演示置信度变化，实际每块包含 32 个词元。</p>
+      <div class="repair-only">
+        <h3 id="repair-title"><span class="en">Revising a single word</span><span class="zh">保留上下文，只修正一个词</span></h3>
+        <p class="demo-note en">In this illustration, the model checks its draft against the subject, masks the verb and predicts a replacement. The other three words stay in place.</p>
+        <p class="demo-note zh">在这个示例中，模型根据主语检查初稿，重新遮盖并预测动词，其余三个词保持不变。</p>
+      </div>
+      <div class="decode-board">
+        <div class="beam-field beam-large">
+          {{ decode_field }}
+          <div class="beam-title"><span class="en">Token confidence</span><span class="zh">词元置信度</span></div>
+          <span class="repair-stage"></span><span class="repair-sentence" lang="en"></span>
+          <div class="beam-sentence" lang="en">The agent solves{% for word in sample_words %} <span>{{ word }}</span>{% endfor %}</div>
+        </div>
+        <div class="repair-panel">
+          <div class="repair-line"><span class="en">Draft</span><span class="zh">初稿</span><p lang="en">Both agents <del>works</del> together.</p></div>
+          <div class="repair-line"><span class="en">Check</span><span class="zh">检查</span><p class="en">The plural subject “both agents” takes “work”.</p><p class="zh">主语 both agents 是复数，动词应为 work。</p></div>
+          <div class="repair-line"><span class="en">Revision</span><span class="zh">修正</span><p lang="en">Both agents <ins>work</ins> together.</p></div>
+        </div>
+        <div class="decode-compare">
+          {{ decoding_rows }}
+        </div>
+      </div>
+    </section>
+    <section data-panel="chem" aria-labelledby="chem-title" hidden>
+      <h3 id="chem-title"><span class="en">Following a hydrogen atom through a reaction</span><span class="zh">追踪一个氢原子的迁移</span></h3>
+      <p class="demo-note en">The orange hydrogen moves between carbon atoms as methylcyclopentadiene rearranges. Drag to rotate the molecule or select a point on the reaction path.</p>
+      <p class="demo-note zh">甲基环戊二烯重排时，橙色氢原子在两个碳原子之间迁移。拖动可旋转分子，点击反应路径上的阶段可跳转。</p>
+      <div class="chem-board">
+        <div class="structure">
+          <canvas width="780" height="530" role="img" tabindex="0" aria-label="Molecular structure. Drag or use arrow keys to rotate." data-zh="分子结构，可拖动或用方向键旋转。"></canvas>
+          <span class="formula">C₆H₈</span>
+          <button class="reset-view" type="button" aria-label="Reset view" data-zh="重置视角"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4 5v5h5M4.8 10a8 8 0 1 1 .6 6" stroke="currentColor" fill="none"/></svg></button>
+        </div>
+        <div class="profile-chart">
+          <span class="chart-key"><span class="en">Relative energy</span><span class="zh">相对能量</span></span>
+          <div class="energy"><span id="energy-val">0.0</span> <small>kcal/mol</small></div>
+          <svg aria-hidden="true" viewBox="0 0 304 128" class="energy-chart">
+            <path d="M4 12H300M4 64H300M4 116H300" fill="none" stroke="#d6e0d9" stroke-dasharray="3 4"/>
+            <path class="energy-fill" fill="#d7e9e3"/>
+            <path class="energy-line" fill="none" stroke="#197669" stroke-width="2.5" stroke-linejoin="round"/>
+            <path class="energy-marker" stroke="#b84b2e" stroke-width="1" stroke-dasharray="3 3"/>
+            <circle class="energy-dot" r="5.75" fill="#c95838" stroke="white" stroke-width="2"/>
+          </svg>
+          <div class="jump-point">
+            <button type="button" data-step="0"><span class="en">Reactant</span><span class="zh">反应物</span></button>
+            <button type="button" data-step="49"><span class="en">Transition state</span><span class="zh">过渡态</span></button>
+            <button type="button" data-step="94"><span class="en">Product</span><span class="zh">产物</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section data-panel="robot" aria-labelledby="robot-title" hidden>
+      <h3 id="robot-title"><span class="en">Robotic circuit board assembly</span><span class="zh">对比两种模型控制机械臂装配电路板的过程</span></h3>
+      <p class="demo-note en">Compare how SDAR2-VLA and an autoregressive model position the board and fasten the screws. The two trials play side by side at 8× speed.</p>
+      <p class="demo-note zh">左侧由 SDAR2-VLA 控制，右侧由自回归模型控制。两组试验以 8 倍速同步回放，从电路板定位到拧紧螺丝。</p>
+      <video controls playsinline muted preload="none" data-file="assets/qi/demos/assembly.mp4" width="1152" height="648" aria-label="Circuit board assembly comparison" data-zh="机械臂装配电路板对比视频"></video>
+      <p class="media-error" role="alert" hidden><span class="en">Playback unavailable. Open the original video on the project page below.</span><span class="zh">当前环境无法播放，请点击下方链接查看项目页原视频。</span></p>
+    </section>
+    <div class="play-controls">
+      <button type="button" class="playback" aria-label="Play" title="Play">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path class="go" d="M7 4v16l13-8z"/><path class="stop" d="M5.5 4H10v16H5.5zM14 4h4.5v16H14z"/></svg>
+      </button>
+      <input type="range" min="0" max="1000" step="1" value="0" aria-label="Demo progress" data-zh="演示进度">
+      <span class="run-time"></span>
+      <button type="button" class="speed" aria-label="Playback speed" data-zh="播放速度">1×</button>
+    </div>
+    <div class="demo-foot">
+      <span class="detail"></span>
+      <a class="more demo-source" href="{{ sdar_url }}" target="_blank" rel="noopener"><span class="en">Original demo</span><span class="zh">项目原演示</span>{{ external }}</a>
+    </div>
+  </div>
+</dialog>
+<dialog id="mechanism" aria-labelledby="lab-heading">
+  <div class="lab-inner">
+    <div class="lab-bar">
+      <h2 id="lab-heading"><svg class="icon" aria-hidden="true"><use href="#i-bonds"/></svg>MARTI-ARCHE</h2>
+      <div class="lab-cases" role="group" aria-label="Select a chemistry case" data-zh="选择计算化学案例">
+        <button type="button" data-case="0"><b>L3</b><span class="en">Validation</span><span class="zh">机理验证</span></button>
+        <button type="button" data-case="1"><b>L4</b><span class="en">Discovery</span><span class="zh">机理发现</span></button>
+        <button type="button" data-case="2"><span class="en">Solar cell</span><span class="zh">有机光伏</span></button>
+      </div>
+      <button type="button" class="lab-exit" aria-label="Close chemistry demo" data-zh="关闭计算化学演示" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="lab-content">
+      <div class="lab-eyebrow"></div>
+      <h3 id="lab-question"></h3>
+      <div class="lab-stage">
+        <div class="lab-team" role="group" aria-label="Jump to an agent’s step" data-zh="跳转至智能体对应步骤">
+          <h4><span class="en">AI agent team</span><span class="zh">AI 多智能体协作</span></h4>
+          <div class="lab-steps">
+            {% assign roles = "plan,lab,scan,report" | split: "," %}
+            {% for role in roles %}
+            <button type="button" class="lab-step" data-phase="{{ forloop.index0 }}">
+              <span class="lab-icon"><svg class="icon" aria-hidden="true"><use href="#i-{{ role }}"/></svg></span>
+              <span><b></b><small></small></span>
+            </button>
+            {% endfor %}
+            <i class="lab-pulse" aria-hidden="true"></i>
+          </div>
+        </div>
+        <div class="lab-model">
+          <div class="lab-model-head">
+            <span class="lab-system"></span>
+            <button type="button" class="lab-reset" aria-label="Reset view" data-zh="重置视角"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg></button>
+          </div>
+          <canvas tabindex="0" role="img" aria-label="3D molecular structure. Drag or use arrow keys to rotate. Press Home to reset." data-zh="三维分子结构。拖动或使用方向键旋转，按 Home 重置。"></canvas>
+          <div class="lab-legend"></div>
+        </div>
+        <div class="lab-evidence">
+          <h4></h4>
+          <div class="lab-units"></div>
+          <svg class="lab-lines" viewBox="0 0 300 144" role="img"></svg>
+          <div class="lab-points" role="group" aria-label="Inspect a point" data-zh="选取一个数据点"></div>
+          <div class="lab-values"></div>
+        </div>
+        <div class="opv-proof">
+          <h4><span class="en">Agent exchange</span><span class="zh">智能体协作</span></h4>
+          <div class="agent-network" aria-hidden="true">
+            <svg class="agent-links" viewBox="0 0 200 110" preserveAspectRatio="none" fill="none">
+              <path d="M100 20 Q45 8 35 73"/><path d="M100 20 Q155 8 165 73"/>
+              <path d="M35 73 Q100 44 165 73"/><path d="M35 73 Q100 92 165 73"/>
+              <circle r="3"/><circle r="3"/><circle r="3"/><circle r="3"/>
+            </svg>
+            {% assign roles = "plan,lab,scan" | split: "," %}
+            {% for role in roles %}
+            <div class="lab-mini-step"><span class="lab-icon"><svg class="icon"><use href="#i-{{ role }}"/></svg></span><b></b></div>
+            {% endfor %}
+          </div>
+          <div class="opv-result"><span></span><strong>P3HT : PCBM</strong></div>
+        </div>
+      </div>
+      <details class="lab-record">
+        <summary>
+          <svg class="icon lab-code" aria-hidden="true"><use href="#i-code"/></svg>
+          <span class="lab-task"></span>
+          <span class="lab-strip" aria-hidden="true"></span>
+          <b class="lab-count"></b>
+          <svg class="icon lab-arrow" aria-hidden="true"><use href="#i-down"/></svg>
+        </summary>
+        <div class="lab-record-body" tabindex="0" role="region" aria-label="Recorded calculations" data-zh="计算记录"></div>
+      </details>
+      <div class="lab-summary" aria-live="polite" aria-atomic="true">
+        <div class="lab-job"><span></span><strong></strong></div>
+        <p></p>
+      </div>
+      <div class="lab-controls">
+        <button type="button" class="lab-play" aria-label="Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path class="go" d="M7 4v16l13-8z"/><path class="stop" d="M5.5 4H10v16H5.5zM14 4h4.5v16H14z"/></svg>
+        </button>
+        <input type="range" min="0" max="24000" step="10" value="0" aria-label="Workflow progress" data-zh="演示进度">
+        <span class="lab-time"></span>
+        <button type="button" class="lab-speed" aria-label="Change playback speed" data-zh="切换播放速度">1×</button>
+      </div>
+      <div class="lab-foot">
+        <span class="en">Agent roles are illustrative. Calculations replay recorded SDAR2 results.</span>
+        <span class="zh">智能体分工为示意，计算过程按 SDAR2 原始数据回放。</span>
+        <span class="opv-note"><span class="en">Concept demo with a published material pair. No new material or performance result is claimed.</span><span class="zh">材料组合来自已发表文献。智能体协作与器件结构为概念示意，未实测性能。</span></span>
+        <a class="more lab-source" href="{{ sdar_url }}#chem" target="_blank" rel="noopener">SDAR2 {{ external }}</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+<script type="application/json" id="lab-data">{{ site.data.qi_mechanism.data }}</script>
+<script type="application/json" id="irc-frames">{{ site.data.qi_sdar2.irc }}</script>
+<script src="assets/qi/profile.js"></script>
+<script src="assets/qi/motion.js"></script>
+<script src="assets/qi/demos.js"></script>
+</body>
+</html>

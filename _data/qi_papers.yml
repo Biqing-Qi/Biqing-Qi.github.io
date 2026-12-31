@@ -1,0 +1,518 @@
+- id: '2610.27598'
+  title: 'Meta Expert: Cross-Layer Expert Sharing for Storage- and Retrieval-Efficient MoE'
+  venue: arXiv 2026
+  authors: Ermo Hua, Xiangyu Hong, Baiting Wu, Che Jiang, Haozheng Hou, Yicheng Gu, Hanjing Wang, Qirui Zeng, Ming Zhang, Ning Ding, Qipeng Guo, Youbang Sun, Biqing Qi, Bowen Zhou
+  url: https://arxiv.org/abs/2610.27598
+  keywords: models
+  topics: diffusion
+  related: true
+  figure: assets/qi/figures/2610.27598.png
+  figure_no: 2
+  figure_page: 3
+  thumbnail: assets/qi/thumbs/2610.27598.webp
+  alt_en: Layer-specific experts compared with experts shared across layers
+  alt_zh: 逐层独立专家与跨层共享专家的结构对比
+
+- id: '2610.28578'
+  title: 'Sage-A1.5: From Long-Horizon Execution to Scientific Exploration with Capability Composition'
+  venue: arXiv 2026
+  authors: Wenjie Lou, Tianshuo Peng, Shiyang Feng, Shengji Tang, Runmin Ma, Ruizhe Chen, Jinxin Shi, Haoyang Peng, Fangchen Yu, Zhijie Zhong, Yuhao Zhou, Yue Fan, Yixin Chen, Yiming Wu, Yiheng Wang, Yigeng Jiang, Yichen Jiang, Yi Xie, Xu Guo, Xiaohan He, Tao Hu, Songtao Huang, Siyu Zhou, Shuaiyu Zhang, Shangheng Du, Qinglong Cao, Kun Li, Jingqi Ye, Hongbin Zhou, Guohang Yan, Zongsheng Cao, Ziyi Wang, Zhuo Liu, Zhiyin Yu, Zhiwang Zhou, Zelin Tan, Yuqing Zhu, Yaoze Zhang, Yang Chen, Xuming He, Xiuliang Liang, Xingjian Guo, Xiang Zhuang, Weiping Shen, Weida Wang, Tianyuan Zhou, Tianlin Ye, Tengyuan Fan, Siyu Yan, Shuo Li, Shuchen Pu, Shengyuan Xu, Shao Zhang, Ran Wei, Qinyuan Qin, Qingyu Yang, Nianchen Deng, Meng Dai, Kuikun Liu, Kaitao Chen, Juncheng Xiao, Jiangning Liu, Jianbiao Mei, Jia Yu, Haonan He, Hangfan Zhang, Cheng Yang, Chen Zhang, Bihao Zhan, Benteng Cheng, Yuqiang Li, Yihao Liu, Yang Yang, Xujun Fu, Xiaosong Wang, Xiangyu Yue, Wenwei Zhang, Shuyue Hu, Pinlong Cai, Mianxin Liu, Lei Bai, Jie Zhou, Jie Hou, Jiamin Wu, Hui Wang, Haijun Li, Guangyu Wang, Dongzhan Zhou, Chunfeng Song, Chao Yang, Biqing Qi, Xing Xie, Dahua Lin, Bowen Zhou, Xiangchao Yan, Wenlong Zhang, Shufei Zhang, Peng Ye, Bo Zhang
+  url: https://arxiv.org/abs/2610.28578
+  project: https://alpha-innovator.github.io/Sage-A1.5/#capabilities
+  keywords: science agents
+  topics: agents
+  figure: assets/qi/figures/2610.28578.png
+  figure_no: 2
+  figure_page: 4
+  thumbnail: assets/qi/thumbs/2610.28578.webp
+  alt_en: Training stages and agent orchestration in Sage-A1.5
+  alt_zh: Sage-A1.5 的训练流程与智能体调度
+
+- id: '2609.11147'
+  alias: ARCHE
+  title: Autonomous Chemical Mechanistic Discovery through Agentic Reasoning and Validation
+  venue: arXiv 2026
+  authors: Dong Li, Sixuan Mi, Zihao Ye, Huan Xiong, Tao Xu, Tong Zhu, Aijia Zhang, Junqi Gao, Kaiyan Zhang, Shijie Wang, Bowen Zhou, Yuqiang Li, Biqing Qi
+  url: https://arxiv.org/abs/2609.11147
+  code: https://github.com/JetAstra/Arche-Harness
+  keywords: science agents
+  topics: agents
+  figure: assets/qi/figures/2609.11147.png
+  figure_no: 1
+  figure_page: 4
+  thumbnail: assets/qi/thumbs/2609.11147.webp
+  alt_en: How ARCHE proposes and evaluates hypotheses about chemical reactions
+  alt_zh: ARCHE 提出并验证化学反应机理假设的流程
+
+- id: '2510.26083'
+  title: 'Nirvana: A Specialized Generalist Model With Task-Aware Memory Mechanism'
+  venue: ACL 2026
+  authors: Yuhua Jiang, Shuang Cheng, Yihao Liu, Ermo Hua, Che Jiang, Weigao Sun, Yu Cheng, Feifei Gao, Biqing Qi†, Bowen Zhou
+  url: https://arxiv.org/abs/2510.26083
+  figure: images/nirvana.png
+  code: https://github.com/JetAstra/Nirvana
+  keywords: models
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2510.26083.webp
+  alt_en: Nirvana’s task-aware memory trigger and specialized memory updater
+  alt_zh: Nirvana 的任务感知记忆触发器与专用记忆更新器
+
+- id: '2510.06303'
+  title: 'SDAR: A Synergistic Diffusion-AutoRegression Paradigm for Scalable Sequence Generation'
+  venue: ACL 2026
+  authors: Shuang Cheng, Yihan Bian, Dawei Liu, Linfeng Zhang, Qian Yao, Zhongbo Tian, Wenhai Wang, Qipeng Guo, Kai Chen, Biqing Qi†, Bowen Zhou
+  url: https://arxiv.org/abs/2510.06303
+  figure: images/sdar.png
+  code: https://github.com/JetAstra/SDAR
+  keywords: models SDAR2
+  topics: diffusion
+  thumbnail: assets/qi/thumbs/2510.06303.webp
+  alt_en: Causal attention during training and blockwise attention during parallel decoding
+  alt_zh: 自回归训练中的因果注意力与并行解码的块内注意力
+
+- id: marti
+  title: 'MARTI: A Framework for Multi-Agent LLM Systems Reinforced Training and Inference'
+  venue: ICLR 2026
+  authors: Kaiyan Zhang, Kai Tian, Runze Liu, Sihang Zeng, Xuekai Zhu, Guoli Jia, Yuchen Fan, Xingtai Lv, Yuxin Zuo, Che Jiang, Yuru Wang, Jianyu Wang, Ermo Hua, Xinwei Long, Junqi Gao, Youbang Sun, Zhiyuan Ma, Ganqu Cui, Ning Ding, Biqing Qi, Bowen Zhou
+  url: https://openreview.net/pdf?id=E7jZqo0A50
+  role: lead
+  figure: images/marti.png
+  code: https://github.com/TsinghuaC3I/MARTI
+  keywords: agents
+  topics: agents
+  thumbnail: assets/qi/thumbs/marti.webp
+  alt_en: Agent interaction, shared rewards and distributed policy training in MARTI
+  alt_zh: MARTI 的多智能体交互、集中式奖励与分布式策略训练
+
+- id: '2609.10715'
+  title: 'NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction'
+  venue: arXiv 2026
+  authors: 'The Intern-NCP Team: Jiaqi Cao, Chiyu Chen, Shuang Cheng, Xu Cheng, Beiya Dai, Yufan Feng, Kewen Ge, Ruijun Ge, Jiayi Huang, Yang Jiao, Dahua Lin, Zhouhan Lin, Yifan Liu, Yuliang Liu, Biqing Qi, Mowen Ruan, Junzhe Shen, Yunchong Song, Hao Sun, Zhongbo Tian, Yixuan Wang, Rubin Wei, Jiaxin Xiong, Kangyu Yang, Qian Yao, Qi Zhang, Bowen Zhou'
+  url: https://arxiv.org/abs/2609.10715
+  project: https://huggingface.co/collections/ArchSpace-Collection/ncp-archpreview
+  keywords: models
+  topics: diffusion
+  related: true
+  figure: assets/qi/figures/2609.10715.png
+  figure_no: 2
+  figure_page: 5
+  thumbnail: assets/qi/thumbs/2609.10715.webp
+  alt_en: NCP token encoder, concept module and token decoder
+  alt_zh: NCP 的词元编码器、概念模块与词元解码器
+
+- id: '2608.14290'
+  title: 'Intern-S2-Mobius: Foundation Model with Decoupled Knowledge and Reasoning'
+  venue: arXiv 2026
+  authors: Kai Chen, Jifeng Ding, Ning Ding, Jiaye Ge, Lixin Gu, Yicheng Gu, Qipeng Guo, Ermo Hua, Haian Huang, Haozheng Hou, Jie Hou, Xiangyu Hong, Che Jiang, Minxi Jin, Cheng Liang, Dahua Lin, Dawei Liu, Kuikun Liu, Chengqi Lv, Haijun Lv, Han Lv, Ningsheng Ma, Biqing Qi, Jianmin Qian, Shiya Su, Youbang Sun, Huanze Tang, Zhongbo Tian, Hanjing Wang, Rui Wang, Ting Wang, Yi Wang, Baiting Wu, Jun Xu, Bowen Yang, Hui Wang, Weida Wang, Haochen Ye, Jiashuo Yu, Shan Yu, Xiaoyi Yu, Qirui Zeng, Qi Zhang, Ming Zhang, Wenwei Zhang, Bowen Zhou, Xinyu Zhou
+  url: https://arxiv.org/abs/2608.14290
+  project: https://huggingface.co/internlm/Intern-S2-Mobius
+  keywords: models
+  topics: diffusion
+  related: true
+  figure: assets/qi/figures/2608.14290.png
+  figure_no: 1
+  figure_page: 1
+  thumbnail: assets/qi/thumbs/2608.14290.webp
+  alt_en: Transformer blocks compared with the shared memory in Mobius
+  alt_zh: Transformer 与 Mobius 共享记忆架构对比
+
+- id: '2603.25040'
+  title: 'Intern-S1-Pro: Scientific Multimodal Foundation Model at Trillion Scale'
+  venue: arXiv 2026
+  authors: Yicheng Zou, Dongsheng Zhu, Lin Zhu, Tong Zhu, Yunhua Zhou, Peiheng Zhou, Xinyu Zhou, Dongzhan Zhou, Zhiwang Zhou, Yuhao Zhou, Bowen Zhou, Zhanping Zhong, Zhijie Zhong, Haiteng Zhao, Penghao Zhao, Xiaomeng Zhao, Zhiyuan Zhao, Yechen Zhang, Jin Zhang, Wenwei Zhang, Hongjie Zhang, Zhuo Zhang, Wenlong Zhang, Bo Zhang, Chao Zhang, Chen Zhang, Yuhang Zang, Fei Yuan, Jiakang Yuan, Jiashuo Yu, Jinhui Yin, Haochen Ye, Qian Yao, Bowen Yang, Danni Yang, Kaichen Yang, Ziang Yan, Jun Xu, Yicheng Xu, Wanghan Xu, Xuenan Xu, Chao Xu, Ruiliang Xu, Shuhao Xing, Long Xing, Xinchen Xie, Ling-I Wu, Zijian Wu, Zhenyu Wu, Lijun Wu, Yue Wu, Jianyu Wu, Wen Wu, Fan Wu, Xilin Wei, Qi Wei, Bingli Wang, Rui Wang, Ziyi Wang, Zun Wang, Yi Wang, Haomin Wang, Yizhou Wang, Lintao Wang, Yiheng Wang, Longjiang Wang, Bin Wang, Jian Tong, Zhongbo Tian, Huanze Tang, Chen Tang, Shixiang Tang, Yu Sun, Qiushi Sun, Xuerui Su, Qisheng Su, Chenlin Su, Demin Song, Jin Shi, Fukai Shang, Yuchen Ren, Pengli Ren, Xiaoye Qu, Yuan Qu, Jiantao Qiu, Yu Qiao, Biqing Qi, Runyu Peng, Tianshuo Peng, Jiahui Peng, Qizhi Pei, Zhuoshi Pan, Linke Ouyang, Wenchang Ning, Yichuan Ma, Zerun Ma, Ningsheng Ma, Runyuan Ma, Chengqi Lyu, Haijun Lv
+  url: https://arxiv.org/abs/2603.25040
+  project: https://huggingface.co/internlm/Intern-S1-Pro
+  keywords: models science
+  topics: agents
+  figure: assets/qi/figures/2603.25040.png
+  figure_no: 1
+  figure_page: 2
+  thumbnail: assets/qi/thumbs/2603.25040.webp
+  alt_en: The three stages of the SAGE framework used by Intern-S1-Pro
+  alt_zh: Intern-S1-Pro 采用的 SAGE 三层框架
+
+- id: '2505.19897'
+  title: 'ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows'
+  venue: ICLR 2026
+  authors: Qiushi Sun, Zhoumianze Liu, Chang Ma, Zichen Ding, Fangzhi Xu, Zhangyue Yin, Haiteng Zhao, Zhenyu Wu, Kanzhi Cheng, Zhaoyang Liu, Jianing Wang, Qintong Li, Xiangru Tang, Tianbao Xie, Xiachong Feng, Xiang Li, Ben Kao, Wenhai Wang, Biqing Qi, Lingpeng Kong, Zhiyong Wu
+  url: https://arxiv.org/abs/2505.19897
+  figure: images/scienceboard.png
+  code: https://github.com/OS-Copilot/ScienceBoard
+  project: https://qiushisun.github.io/ScienceBoard-Home/
+  keywords: agents science
+  topics: agents
+  thumbnail: assets/qi/thumbs/2505.19897.webp
+  alt_en: Examples of scientific tasks performed through software interfaces
+  alt_zh: 通过软件界面完成科学任务的示例
+
+- id: '2509.15221'
+  title: 'ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data'
+  venue: ICLR 2026
+  authors: Zhaoyang Liu, Jingjing Xie, Zichen Ding, Zehao Li, Bowen Yang, Zhenyu Wu, Xuehui Wang, Qiushi Sun, Shi Liu, Weiyun Wang, Shenglong Ye, Qingyun Li, Xuan Dong, Yue Yu, Chenyu Lu, YunXiang Mo, Yao Yan, Zeyue Tian, Xiao Zhang, Yuan Huang, Yiqian Liu, Weijie Su, Gen Luo, Xiangyu Yue, Biqing Qi, Kai Chen, Bowen Zhou, Yu Qiao, Qifeng Chen, Wenhai Wang
+  url: https://arxiv.org/abs/2509.15221
+  figure: images/scalecua.png
+  code: https://github.com/OpenGVLab/ScaleCUA
+  keywords: agents
+  topics: agents
+  thumbnail: assets/qi/thumbs/2509.15221.webp
+  alt_en: Benchmark results for computer use agents
+  alt_zh: 计算机操作智能体的基准评测结果
+
+- id: '2504.00891'
+  title: 'GenPRM: Scaling Test-Time Compute of Process Reward Models via Generative Reasoning'
+  venue: AAAI 2026
+  authors: Jian Zhao, Runze Liu, Kaiyan Zhang, Zhimu Zhou, Junqi Gao, Dong Li, Jiafei Lyu, Zhouyi Qian, Biqing Qi†, Xiu Li, Bowen Zhou
+  url: https://arxiv.org/abs/2504.00891
+  figure: images/genprm.png
+  keywords: learning
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2504.00891.webp
+  alt_en: GenPRM used as a verifier and a critic
+  alt_zh: GenPRM 作为验证器和评判器的实验结果
+
+- id: '2509.08827'
+  title: A Survey of Reinforcement Learning for Large Reasoning Models
+  venue: arXiv 2025
+  authors: Kaiyan Zhang, Yuxin Zuo, Bingxiang He, Youbang Sun, Runze Liu, Che Jiang, Yuchen Fan, Kai Tian, Guoli Jia, Pengfei Li, Yu Fu, Xingtai Lv, Yuchen Zhang, Sihang Zeng, Shang Qu, Haozhan Li, Shijie Wang, Yuru Wang, Xinwei Long, Fangfu Liu, Xiang Xu, Jiaze Ma, Xuekai Zhu, Ermo Hua, Yihao Liu, Zonglin Li, Huayu Chen, Xiaoye Qu, Yafu Li, Weize Chen, Zhenzhao Yuan, Junqi Gao, Dong Li, Zhiyuan Ma, Ganqu Cui, Zhiyuan Liu, Biqing Qi†, Ning Ding, Bowen Zhou
+  url: https://arxiv.org/abs/2509.08827
+  figure: images/rlsurvey.png
+  code: https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs
+  keywords: learning
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2509.08827.webp
+  alt_en: Overview of reinforcement learning for reasoning models
+  alt_zh: 推理模型强化学习的研究框架
+
+- id: '2504.16084'
+  title: 'TTRL: Test-Time Reinforcement Learning'
+  venue: NeurIPS 2025
+  authors: Yuxin Zuo, Kaiyan Zhang, Li Sheng, Shang Qu, Ganqu Cui, Xuekai Zhu, Haozhan Li, Yuchen Zhang, Xinwei Long, Ermo Hua, Biqing Qi, Youbang Sun, Zhiyuan Ma, Lifan Yuan, Ning Ding, Bowen Zhou
+  url: https://arxiv.org/abs/2504.16084
+  figure: images/ttrl.png
+  keywords: learning
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2504.16084.webp
+  alt_en: Estimating labels and rewards for test-time reinforcement learning
+  alt_zh: 测试时强化学习中的标签估计与奖励计算
+
+- id: '2405.11870'
+  title: 'Intuitive Fine-Tuning: Towards Simplifying Alignment into a Single Process'
+  venue: ACL 2025 · Oral
+  authors: Ermo Hua, Biqing Qi†, Kaiyan Zhang, Kai Tian, Xingtai Lv, Ning Ding, Bowen Zhou
+  url: https://arxiv.org/abs/2405.11870
+  figure: images/ift.png
+  alias: 'Intuitive Fine-Tuning: Towards Unifying SFT and RLHF into a Single Process'
+  keywords: learning
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2405.11870.webp
+  alt_en: Comparison of fine-tuning and preference optimization methods
+  alt_zh: 微调与偏好优化方法对比
+
+- id: '2412.00054'
+  title: 'Less is More: Efficient Model Merging with Binary Task Switch'
+  venue: CVPR 2025 · Highlight
+  authors: Biqing Qi, Fangyuan Li, Zhen Wang, Junqi Gao, Dong Li, Peng Ye, Bowen Zhou
+  url: https://arxiv.org/abs/2412.00054
+  figure: images/modelmerge.png
+  keywords: models
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2412.00054.webp
+  alt_en: Binary task switches and automatic task selection
+  alt_zh: 二值任务开关与自动任务选择
+
+- id: '2506.15721'
+  title: 'Bohdi: Heterogeneous LLM Fusion with Automatic Data Exploration'
+  venue: NeurIPS 2025
+  authors: Junqi Gao, Zhichang Guo, Dazhi Zhang, Dong Li, Runze Liu, Pengfei Li, Kai Tian, Biqing Qi†
+  url: https://arxiv.org/abs/2506.15721
+  figure: images/bohdi.png
+  keywords: models
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2506.15721.webp
+  alt_en: Data exploration and fusion for heterogeneous language models
+  alt_zh: 异构语言模型的数据探索与融合
+
+- id: '2506.03939'
+  title: 'Graph Counselor: Adaptive Graph Exploration via Multi-Agent Synergy to Enhance LLM Reasoning'
+  venue: ACL 2025
+  authors: Junqi Gao, Xiang Zou, Ying Ai, Dong Li, Yichen Niu, Biqing Qi†, Jianxing Liu
+  url: https://arxiv.org/abs/2506.03939
+  figure: images/graphcounselor.png
+  keywords: agents
+  topics: agents
+  thumbnail: assets/qi/thumbs/2506.03939.webp
+  alt_en: Agent collaboration to explore a graph and answer questions
+  alt_zh: 多智能体协作探索图结构并回答问题
+
+- id: '2410.09403'
+  title: 'Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System'
+  venue: ACL 2025
+  authors: Haoyang Su, Renqi Chen, Shixiang Tang, Zhenfei Yin, Xinzhe Zheng, Jinzhe Li, Biqing Qi, Qi Wu, Hui Li, Wanli Ouyang, Philip Torr, Bowen Zhou, Nanqing Dong
+  url: https://arxiv.org/abs/2410.09403
+  figure: images/manyheads.png
+  keywords: science agents
+  topics: agents
+  thumbnail: assets/qi/thumbs/2410.09403.webp
+  alt_en: Multi-agent generation and review of scientific ideas
+  alt_zh: 多智能体生成与审阅科学创意的过程
+
+- id: '2508.10308'
+  title: 'ReviewRL: Towards Automated Scientific Review with RL'
+  venue: EMNLP 2025
+  authors: Sihang Zeng, Kai Tian, Kaiyan Zhang, Yuru Wang, Junqi Gao, Runze Liu, Sa Yang, Jingxuan Li, Xinwei Long, Jiaheng Ma, Biqing Qi†, Bowen Zhou
+  url: https://arxiv.org/abs/2508.10308
+  figure: images/ReviewRL.png
+  keywords: science
+  topics: agents
+  thumbnail: assets/qi/thumbs/2508.10308.webp
+  alt_en: ReviewRL training with reviewer ratings and a process reward model
+  alt_zh: 利用审稿评分和过程奖励模型训练 ReviewRL
+
+- id: '2412.17739'
+  title: 'Fourier Position Embedding: Enhancing Attention''s Periodic Extension for Length Generalization'
+  venue: ICML 2025
+  authors: Ermo Hua, Che Jiang, Xingtai Lv, Kaiyan Zhang, Youbang Sun, Yuchen Fan, Xuekai Zhu, Biqing Qi†, Ning Ding, Bowen Zhou
+  url: https://arxiv.org/abs/2412.17739
+  figure: images/fope.png
+  keywords: models
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2412.17739.webp
+  alt_en: Position encodings and their frequency components
+  alt_zh: 位置编码与频率分量对比
+
+- id: '2508.01680'
+  title: 'T-GRAG: A Dynamic GraphRAG Framework for Resolving Temporal Conflicts and Redundancy in Knowledge Retrieval'
+  venue: ACM MM 2025
+  authors: Dong Li, Yichen Niu, Ying Ai, Xiang Zou, Biqing Qi†, Jianxing Liu
+  url: https://arxiv.org/abs/2508.01680
+  alias: 'T-GRAG: Temporal Graph Retrieval Augmented Generation'
+  keywords: models
+  topics: agents
+  figure: assets/qi/figures/2508.01680.png
+  figure_no: 2
+  figure_page: 4
+  thumbnail: assets/qi/thumbs/2508.01680.webp
+  alt_en: Temporal graph retrieval and answer generation in T-GRAG
+  alt_zh: T-GRAG 的时序图检索与回答生成
+
+- id: '2412.11777'
+  title: Fast and Slow Gradient Approximation for Binary Neural Network Optimization
+  venue: AAAI 2025 · Oral
+  authors: Xinquan Chen, Junqi Gao, Biqing Qi†, Dong Li, Yiang Luo, Fangyuan Li, Pengfei Li
+  url: https://arxiv.org/abs/2412.11777
+  keywords: learning
+  topics: diffusion
+  related: true
+  figure: assets/qi/figures/2412.11777.png
+  figure_no: 1
+  figure_page: 4
+  thumbnail: assets/qi/thumbs/2412.11777.webp
+  alt_en: Combining fast and slow gradients for binary networks
+  alt_zh: 二值网络中快慢梯度的生成与融合
+
+- id: '2403.04140'
+  title: Contrastive Augmented Graph2Graph Memory Interaction for Few Shot Continual Learning
+  venue: TCSVT 2025
+  authors: Biqing Qi, Junqi Gao, Xingquan Chen, Dong Li, Jianxing Liu, Ligang Wu, Bowen Zhou
+  url: https://arxiv.org/abs/2403.04140
+  figure: images/fewshot.png
+  keywords: learning
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2403.04140.webp
+  alt_en: Continual learning through graph memory interaction
+  alt_zh: 基于图记忆交互的持续学习
+
+- id: '2502.06703'
+  title: Can 1B LLM Surpass 405B LLM? Rethinking Compute-Optimal Test-Time Scaling
+  venue: ICLR 2025 · RLLLM workshop
+  authors: Runze Liu, Junqi Gao, Jian Zhao, Kaiyan Zhang, Xiu Li, Biqing Qi†, Wanli Ouyang, Bowen Zhou
+  url: https://arxiv.org/abs/2502.06703
+  figure: images/1b.png
+  code: https://github.com/RyanLiu112/compute-optimal-tts
+  keywords: learning
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2502.06703.webp
+  alt_en: Comparing model sizes and test-time compute on mathematics tasks
+  alt_zh: 数学任务中模型规模与推理计算量的对比
+
+- id: '2508.18265'
+  title: 'InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency'
+  venue: Technical report 2025
+  authors: Weiyun Wang, Zhangwei Gao, Lixin Gu, Hengjun Pu, Long Cui, Xingguang Wei, Zhaoyang Liu, Linglin Jing, Shenglong Ye, Jie Shao, Zhaokai Wang, Zhe Chen, Hongjie Zhang, Ganlin Yang, Haomin Wang, Qi Wei, Jinhui Yin, Wenhao Li, Erfei Cui, Guanzhou Chen, Zichen Ding, Changyao Tian, Zhenyu Wu, Jingjing Xie, Zehao Li, Bowen Yang, Yuchen Duan, Xuehui Wang, Zhi Hou, Haoran Hao, Tianyi Zhang, Songze Li, Xiangyu Zhao, Haodong Duan, Nianchen Deng, Bin Fu, Yinan He, Yi Wang, Conghui He, Botian Shi, Junjun He, Yingtong Xiong, Han Lv, Lijun Wu, Wenqi Shao, Kaipeng Zhang, Huipeng Deng, Biqing Qi, Jiaye Ge, Qipeng Guo, Wenwei Zhang, Songyang Zhang, Maosong Cao, Junyao Lin, Kexian Tang, Jianfei Gao, Haian Huang, Yuzhe Gu, Chengqi Lyu, Huanze Tang, Rui Wang, Haijun Lv, Wanli Ouyang, Limin Wang, Min Dou, Xizhou Zhu, Tong Lu, Dahua Lin, Jifeng Dai, Weijie Su, Bowen Zhou, Kai Chen, Yu Qiao, Wenhai Wang, Gen Luo
+  url: https://arxiv.org/abs/2508.18265
+  figure: images/internvl35.png
+  code: https://github.com/OpenGVLab/InternVL
+  keywords: models
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2508.18265.webp
+  alt_en: InternVL3.5 multimodal evaluation results
+  alt_zh: InternVL3.5 的多模态评测结果
+
+- id: '2509.21861'
+  title: 'SpecMol: A Spectroscopy-Grounded Foundation Model for Multi-Task Molecular Learning'
+  venue: arXiv 2025
+  authors: Shuaike Shen, Jiaqing Xie, Zhuo Yang, Antong Zhang, Shuzhou Sun, Ben Gao, Tianfan Fu, Biqing Qi†, Yuqiang Li
+  url: https://arxiv.org/abs/2509.21861
+  figure: images/spectrum.png
+  alias: 'MolSpectLLM: A Molecular Foundation Model Bridging Spectroscopy, Molecule Elucidation, and 3D Structure Generation'
+  keywords: science
+  topics: agents
+  thumbnail: assets/qi/thumbs/2509.21861.webp
+  alt_en: Spectrum representations for molecular learning
+  alt_zh: 用于分子学习的谱图表示
+
+- id: '2508.10696'
+  title: 'Chem3DLLM: 3D Multimodal Large Language Models for Chemistry'
+  venue: arXiv 2025
+  authors: Lei Jiang, Shuzhou Sun, Biqing Qi, Yuchen Fu, Xiaohua Xu, Yuqiang Li, Dongzhan Zhou, Tianfan Fu
+  url: https://arxiv.org/abs/2508.10696
+  figure: images/chem.png
+  keywords: science
+  topics: agents
+  thumbnail: assets/qi/thumbs/2508.10696.webp
+  alt_en: Connecting molecular structures and text in Chem3DLLM
+  alt_zh: Chem3DLLM 的分子结构与文本转换流程
+
+- id: '2508.01188'
+  title: 'SpectrumWorld: Artificial Intelligence Foundation for Spectroscopy'
+  venue: arXiv 2025
+  authors: Zhuo Yang, Jiaqing Xie, Shuaike Shen, Daolang Wang, Yeyun Chen, Ben Gao, Shuzhou Sun, Biqing Qi, Dongzhan Zhou, Lei Bai, Linjiang Chen, Shufei Zhang, Qinying Gu, Jun Jiang, Tianfan Fu, Yuqiang Li
+  url: https://arxiv.org/abs/2508.01188
+  figure: images/spectrumbench.png
+  keywords: science
+  topics: agents
+  thumbnail: assets/qi/thumbs/2508.01188.webp
+  alt_en: Spectroscopy data, pretraining and evaluation in SpectrumWorld
+  alt_zh: SpectrumWorld 的光谱数据、预训练与评测
+
+- id: '2507.19132'
+  title: 'OS-MAP: How Far Can Computer-Using Agents Go in Breadth and Depth?'
+  venue: arXiv 2025
+  authors: Xuetian Chen, Yinghao Chen, Xinfeng Yuan, Zhuo Peng, Lu Chen, Yuekeng Li, Zhoujia Zhang, Yingqian Huang, Leyan Huang, Jiaqing Liang, Tianbao Xie, Zhiyong Wu, Qiushi Sun, Biqing Qi†, Bowen Zhou
+  url: https://arxiv.org/abs/2507.19132
+  figure: images/osmap.png
+  keywords: agents
+  topics: agents
+  thumbnail: assets/qi/thumbs/2507.19132.webp
+  alt_en: Computer agents mapped by task scope and levels of autonomy
+  alt_zh: 按任务覆盖范围和自主程度比较计算机智能体
+
+- id: '2403.02628'
+  title: 'Interactive Continual Learning: Fast and Slow Thinking'
+  venue: CVPR 2024
+  authors: Biqing Qi, Xingquan Chen, Junqi Gao, Dong Li, Jianxing Liu, Ligang Wu, Bowen Zhou
+  url: https://arxiv.org/abs/2403.02628
+  figure: images/ICL.png
+  code: https://github.com/Biqing-Qi/Interactive-continual-Learning-Fast-and-Slow-Thinking
+  keywords: learning
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2403.02628.webp
+  alt_en: Fast and slow thinking in interactive continual learning
+  alt_zh: 交互式持续学习中的快思考与慢思考
+
+- id: '2407.08642'
+  title: Towards Building Specialized Generalist AI with System 1 and System 2 Fusion
+  venue: arXiv 2024
+  authors: Kaiyan Zhang*, Biqing Qi*, Bowen Zhou
+  url: https://arxiv.org/abs/2407.08642
+  figure: images/SGI-boom.png
+  keywords: models
+  topics: diffusion
+  related: true
+  thumbnail: assets/qi/thumbs/2407.08642.webp
+  alt_en: Paths from general and specialized capabilities to general intelligence
+  alt_zh: 通用能力与专业能力的演化路径
+
+- id: '2407.08940'
+  title: 'Large Language Models as Biomedical Hypothesis Generators: A Comprehensive Evaluation'
+  venue: COLM 2024
+  authors: Biqing Qi, Kaiyan Zhang, Kai Tian, Haoxiang Li, Zhang-Ren Chen, Sihang Zeng, Ermo Hua, Hu Jinfang, Bowen Zhou
+  url: https://arxiv.org/abs/2407.08940
+  figure: images/hypothesis.png
+  keywords: science
+  topics: agents
+  thumbnail: assets/qi/thumbs/2407.08940.webp
+  alt_en: Collaborative roles in generating scientific hypotheses
+  alt_zh: 科学假设生成过程中的角色分工
+
+- id: '2406.03949'
+  title: 'UltraMedical: Building Specialized Generalists in Biomedicine'
+  venue: NeurIPS 2024 D&B Track · Spotlight
+  authors: Kaiyan Zhang, Sihang Zeng, Ermo Hua, Ning Ding, Zhang-Ren Chen, Zhiyuan Ma, Haoxin Li, Ganqu Cui, Biqing Qi, Xuekai Zhu, Xingtai Lv, Hu Jinfang, Zhiyuan Liu, Bowen Zhou
+  url: https://arxiv.org/abs/2406.03949
+  figure: images/ultramedical.png
+  code: https://github.com/TsinghuaC3I/UltraMedical
+  keywords: science models
+  topics: agents
+  thumbnail: assets/qi/thumbs/2406.03949.webp
+  alt_en: UltraMedical datasets, preference training and medical evaluation
+  alt_zh: UltraMedical 的数据、偏好训练与医学评测
+
+- id: '2411.06659'
+  title: An Efficient Memory Module for Graph Few-Shot Class-Incremental Learning
+  venue: NeurIPS 2024
+  authors: Dong Li, Aijia Zhang, Junqi Gao, Biqing Qi†
+  url: https://arxiv.org/abs/2411.06659
+  keywords: learning
+  topics: diffusion
+  related: true
+  figure: assets/qi/figures/2411.06659.png
+  figure_no: 1
+  figure_page: 3
+  thumbnail: assets/qi/thumbs/2411.06659.webp
+  alt_en: Graph encoder and structured memory in Mecoin
+  alt_zh: Mecoin 的图编码器与结构化记忆
+
+- id: '2405.17534'
+  title: 'SMR: State Memory Replay for Long Sequence Modeling'
+  venue: ACL 2024 (Findings)
+  authors: Biqing Qi, Junqi Gao, Kaiyan Zhang, Dong Li, Jianxing Liu, Ligang Wu, Bowen Zhou
+  url: https://arxiv.org/abs/2405.17534
+  keywords: models
+  topics: diffusion
+  related: true
+  figure: assets/qi/figures/2405.17534.png
+  figure_no: 3
+  figure_page: 5
+  thumbnail: assets/qi/thumbs/2405.17534.webp
+  alt_en: Sample timing and state memory replay
+  alt_zh: 采样时刻调整与状态记忆回放机制
+
+- id: '2406.05534'
+  title: 'Online DPO: Online Direct Preference Optimization with Fast-Slow Chasing'
+  venue: arXiv 2024
+  authors: Biqing Qi, Pengfei Li, Fangyuan Li, Junqi Gao, Kaiyan Zhang, Bowen Zhou
+  url: https://arxiv.org/abs/2406.05534
+  keywords: learning
+  topics: diffusion
+  related: true
+  figure: assets/qi/figures/2406.05534.png
+  figure_no: 1
+  figure_page: 4
+  thumbnail: assets/qi/thumbs/2406.05534.webp
+  alt_en: Fast and slow model updates in online preference optimization
+  alt_zh: 在线偏好优化中的快慢模型更新
+
+- id: '2409.16686'
+  title: 'MSI-Agent: Incorporating Multi-Scale Insight into Embodied Agents for Superior Planning and Decision-Making'
+  venue: EMNLP 2024
+  authors: Dayuan Fu*, Biqing Qi†, Yihuai Gao, Che Jiang, Guanting Dong, Bowen Zhou
+  url: https://arxiv.org/abs/2409.16686
+  figure: images/msiagent.png
+  keywords: agents
+  topics: agents
+  thumbnail: assets/qi/thumbs/2409.16686.webp
+  alt_en: Summarizing and reusing insights from agent experience
+  alt_zh: 从智能体经验中总结并利用多尺度信息

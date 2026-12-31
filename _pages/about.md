@@ -1,20 +1,9 @@
 ---
+layout: researcher
 permalink: /
-title: ""
-excerpt: ""
-author_profile: true
-redirect_from: 
+title: "Biqing Qi · 齐弼卿"
+excerpt: "Biqing Qi studies diffusion language models for lifelong learning at Shanghai AI Lab and the University of Hong Kong, guided by Efficient Closed-Loop AI for AI."
+redirect_from:
   - /about/
   - /about.html
 ---
-
-<span class='anchor' id='about-me'></span>
-{% include_relative includes/intro.md %}
-
-{% include_relative includes/news.md %}
-
-{% include_relative includes/pub.md %}
-
-{% include_relative includes/honers.md %}
-
-{% include_relative includes/others.md %}

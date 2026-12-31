@@ -1,0 +1,12 @@
+- id: '2510.06303'
+  name: SDAR
+  image: sdar
+  en: The SDAR series lays the foundation for efficient diffusion language models and drives innovation across model design, training, and inference.
+  zh: SDAR 系列为构建高效扩散语言模型奠定基础，推动模型架构、训练与推理的系统性创新。
+
+- id: marti
+  name: MARTI-ARCHE
+  image: marti
+  companion: '2609.11147'
+  en: MARTI’s multi-agent coordination enables ARCHE to discover and validate chemical reaction mechanisms in complex, long-horizon tasks.
+  zh: ARCHE 依托 MARTI 的多智能体协同技术，在复杂长程任务中探索并验证化学反应机理。

@@ -1,11 +1,17 @@
-Biqing Qi is currently a XingQi Researcher at the Shanghai AI Lab and the Postdoctoral Fellow at the University of Hong Kong, collaborating with Professor [Yi Ma](https://www.cs.hku.hk/index.php/people/academic-staff/mayi). He received his Ph.D. from the Key Laboratory of Autonomous Intelligent Unmanned Systems [(AIUS)](https://aius.hit.edu.cn/12888/list.htm) at Harbin Institute of Technology, under the joint supervision of the Center for Collaborative & Conversational Intelligence [(C3I)](http://c3i.ee.tsinghua.edu.cn/people/)  at Tsinghua University, guided by Professors [Bowen Zhou](http://web.ee.tsinghua.edu.cn/zhoubowen/zh_CN/index.htm) and [Ligang Wu](https://homepage.hit.edu.cn/wuligang). 
-He serves as a Member of the Technology Center at the Chinese Academy of Engineering (CAE), a Committee Member for the National Supply Chain AI Application Platform, and a Member of the Embodied Intelligence Committee of the Chinese Information Processing Society.
-His research focuses on machine learning and natural language processing. He has published over 60 papers in top-tier conferences and journals, including NeurIPS, CVPR, ACL, and TPAMI. 
-Key contributions include: 1) developing dynamic architectures such as Nirvana, and advancing hardware-software co-design and early stroke screening—work covered by People's Daily; 2) Proposing an interactive continual learning framework and the SDAR model, establishing a leading open-source implementation;
-3) Pioneering the early validation of LLM-driven autonomous hypothesis generation, building the MARTI multi-agent training-inference system, and achieving significant breakthroughs in computational chemistry. His work has garnered significant media attention and has been implemented in leading technology companies such as Tencent, ByteDance, and Xianyuan. He has led two national major projects, one Shanghai municipal major project and one project under the National Natural Science Foundation of China.
+**Biqing Qi** · [Shanghai AI Lab](https://www.shlab.org.cn/) · [The University of Hong Kong](https://www.hku.hk/)
 
+My research focuses on **Diffusion Language Models** for **Lifelong Learning**, guided by the vision of **Efficient Closed-Loop AI for AI**. I study how AI systems can use feedback from one task to improve on the next, given limited computation and interaction.
 
-齐弼卿，上海人工智能实验室星启研究员，港大博士后，合作导师马毅教授，哈工大、清华联培博士，博士生导师周伯文教授与吴立刚教授。现任中国工程院技术专班成员、国家供应链AI平台建设咨询委员会委员、中文信息学会具身智能专委会委员等。长期致力于机器学习与自然语言处理前沿研究，在NeurIPS、CVPR、ACL、TPAMI等高水平会议期刊发表论文60余篇。主要贡献包括：1）创新设计Nirvana等动态通专架构，推动软硬件协同设计与脑卒中早期筛查，成果获《人民日报》报道；2）提出交互式持续学习框架驱动SDAR模型构建，建立领先开源实现，月下载超3万次；3）早期验证大模型驱动独立假设提出研究范式，构建MARTI多智能体训推一体系统，在计算化学领域取得Nature级别科学新发现。相关研究成果在腾讯、阿里、字节及天坛医院等落地闭环。主持4项国家重大课题、上海市重大课题及国家自然基金项目。
+My work spans efficient parallel generation with [SDAR](https://arxiv.org/abs/2510.06303) and [SDAR2](https://jetastra.github.io/SDAR2/), [interactive continual learning](https://arxiv.org/abs/2403.02628), and multi-agent reinforcement learning with [MARTI](https://openreview.net/pdf?id=E7jZqo0A50). In [ARCHE](https://arxiv.org/abs/2609.11147), agents test their proposed reaction mechanisms with computational chemistry tools.
 
-If you are seeking any form of academic collaborations with Shanghai AI Lab or AIUS, SCIR Lab at HIT and Tsinghua C3I Lab, please feel free to email me at [qibiqing7@gmail.com](qibiqing@gmail.com) or [qibiqing@pjlab.org.cn](qibiqing@pjlab.org.cn) or [qibiqing@hku.hk](qibiqing@hku.hk)
+I am a XingQi Researcher at Shanghai AI Lab and a Postdoctoral Fellow at the University of Hong Kong, where I work with Professor [Yi Ma](https://www.cs.hku.hk/index.php/people/academic-staff/mayi). I earned my PhD from Harbin Institute of Technology ([AIUS](https://aius.hit.edu.cn/12888/list.htm)) through a joint program with Tsinghua University ([C3I](https://c3i.ee.tsinghua.edu.cn/people/)). My advisors were Professors [Bowen Zhou](https://web.ee.tsinghua.edu.cn/zhoubowen/zh_CN/index.htm) and [Ligang Wu](https://homepage.hit.edu.cn/wuligang).
 
+**齐弼卿** · [上海人工智能实验室](https://www.shlab.org.cn/) · [香港大学](https://www.hku.hk/)
+
+我研究**扩散语言模型**及其驱动的**终身学习**系统，致力于构建高效闭环、持续自我提升的人工智能。在计算资源和交互次数有限的条件下，我关注如何让 AI 利用每次尝试得到的反馈，学会更好地解决新问题。
+
+我的研究涵盖高效并行生成（SDAR、SDAR2）、交互式持续学习和多智能体强化学习（MARTI）。在 ARCHE 中，智能体利用计算化学工具检验自己提出的反应机理假设。
+
+我是上海人工智能实验室星启研究员、香港大学博士后研究员，合作导师为马毅教授。我在哈尔滨工业大学 AIUS 实验室获得博士学位，由清华大学 C3I 联合培养，师从周伯文教授和吴立刚教授。
+
+[JetAstra](https://github.com/JetAstra) · [小红书](https://www.xiaohongshu.com/user/profile/583a400e7fc5b869b7a71cfc) · [qibiqing7@gmail.com](mailto:qibiqing7@gmail.com) · [qibiqing@pjlab.org.cn](mailto:qibiqing@pjlab.org.cn)

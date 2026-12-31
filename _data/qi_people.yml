@@ -1,0 +1,60 @@
+members:
+  - name: Shijie Wang
+    name_zh: 王诗杰
+    photo: shijie-wang.png
+    en: Researcher · PhD, Institute of Automation, CAS
+    zh: 研究员 · 博士毕业于中国科学院自动化研究所
+  - name: Haixu Song
+    name_zh: 宋海旭
+    photo: haixu-song.png
+    en: Intern, incoming researcher · PhD, Tsinghua University
+    zh: 实习生，即将入职研究员 · 博士毕业于清华大学
+interns:
+  - name: Yuhua Jiang
+    name_zh: 蒋玉骅
+    photo: yuhua-jiang.png
+    en: Tsinghua University · Second-year PhD student
+    zh: 清华大学 · 博士二年级
+  - name: Shuang Cheng
+    name_zh: 程爽
+    photo: shuang-cheng.png
+    en: Zhejiang University · Second-year PhD student
+    zh: 浙江大学 · 博士二年级
+    joint: true
+  - name: Dawei Liu
+    name_zh: 刘大卫
+    photo: dawei-liu.png
+    en: Shanghai Jiao Tong University · Second-year PhD student
+    zh: 上海交通大学 · 博士二年级
+    joint: true
+  - name: Yicheng Gu
+    name_zh: 顾奕成
+    photo: yicheng-gu.png
+    en: Tsinghua University · First-year PhD student
+    zh: 清华大学 · 博士一年级
+    joint: true
+  - name: Haozhen Hou
+    name_zh: 侯皓铮
+    photo: haozhen-hou.png
+    en: Harbin Institute of Technology · First-year PhD student
+    zh: 哈尔滨工业大学 · 博士一年级
+    joint: true
+  - name: Kaifeng Liu
+    name_zh: 刘凯峰
+    photo: kaifeng-liu.png
+    en: Harbin Institute of Technology · First-year PhD student
+    zh: 哈尔滨工业大学 · 博士一年级
+    joint: true
+  - name: Feng Ju
+    name_zh: 琚枫
+    photo: feng-ju.png
+    en: Shanghai Jiao Tong University · Incoming PhD student
+    zh: 上海交通大学 · 即将入学的博士生
+    joint: true
+  - name: Bowen Fu
+    name_zh: 付博文
+    photo: bowen-fu.png
+    en: Shanghai Jiao Tong University · Incoming PhD student
+    zh: 上海交通大学 · 即将入学的博士生
+    joint: true
+alumni: [Xiaowei Sun, Yihao Liu, Cheng Yang, Yihan Di, Yanlin Pan, Tianhe Lin, Yizhuo Di, Xuetian Chen, Xingfeng Yuan, Yinghao Cheng, Linan Chang, Runze Liu, Xunzhe Zhou, Jing Xiao, Yu Zhang, Yongjia Yu, Qianru Lin, Yifan Hu, Guibing Zhang]

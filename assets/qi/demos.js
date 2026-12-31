@@ -259,19 +259,18 @@
       const p=ms/times.decode;
       const index=p<.18?0:p<.38?1:p<.635?2:3;
       const stage=phases[index];
-      const tag=lang('SDAR · Concept','SDAR · 示意');
       if(!fix){
         if(correcting){
           slots.forEach((slot,i)=>setText(slot.text,original[i]));
           delete box.dataset.stage;delete box.dataset.mode;
-          setText($('.beam-stamp',box),'SDAR2');
+          if(expanded)setText($('.beam-stamp',box),'SDAR2');
         }
         correcting=false;
         return;
       }
       correcting=true;
       if(box.dataset.mode!=='correct')box.dataset.mode='correct';
-      setText($('.beam-stamp',box),tag);
+      if(expanded)setText($('.beam-stamp',box),lang('SDAR · Concept','SDAR · 示意'));
       if(box.dataset.stage!==stage)box.dataset.stage=stage;
       slots.forEach((slot,i)=>setText(slot.text,i===2&&p>=.51?'work':revision[i]));
       const action=lang(['Draft','Check agreement','Revise one word','Agreement restored'][index],
@@ -1209,7 +1208,7 @@
       const key=[root.lang,ni,s.phase].join('/');
       if(key!==miniKey){
         miniKey=key;
-        message($('.lab-stamp',chemCard),opv?lang('OPV · Concept','有机光伏 · 示意'):ni?'SDAR2  ·  L4':'SDAR2  ·  L3');
+        message($('.lab-stamp',chemCard),opv?lang('OPV · Concept','有机光伏 · 示意'):ni?'L4':'L3');
         message($('.lab-mini-name',chemCard),opv?'P3HT : PCBM':ni?lang('Nickel catalysis','镍催化偶联'):lang('Aldol addition','羟醛加成'));
         message($('.lab-mini-result',chemCard),lang(...outcomes[ni][s.phase]));
         chemCard.dataset.case=String(ni);

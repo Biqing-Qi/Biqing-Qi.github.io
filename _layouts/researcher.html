@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://biqing-qi.github.io/">
   <link rel="canonical" href="https://biqing-qi.github.io/">
   <link rel="icon" href="assets/qi/seal.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/qi/style.css?v=2">
+  <link rel="stylesheet" href="assets/qi/style.css?v=3">
   <script>
     try {
       if (localStorage.getItem("biqing.lang") === "zh") document.documentElement.lang = "zh";
@@ -31,6 +31,8 @@
 {% assign github = 'https://github.com/Biqing-Qi' %}
 {% assign xhs = site.author.xiaohongshu | default: 'https://www.xiaohongshu.com/user/profile/583a400e7fc5b869b7a71cfc' %}
 {% assign mail = 'qibiqing7@gmail.com' %}
+{% assign lab_mail = 'qibiqing@pjlab.org.cn' %}
+{% assign bowen = 'https://web.ee.tsinghua.edu.cn/zhoubowen/zh_CN/index.htm' %}
 <svg class="icons" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <symbol id="i-plan" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="5" rx="1.3"/><path d="M12 7.5v4.3m-7.5 3.7v-2A1.5 1.5 0 0 1 6 12h12a1.5 1.5 0 0 1 1.5 1.5v2M12 12v3.5"/><circle cx="4.5" cy="18" r="2.4"/><circle cx="12" cy="18" r="2.4"/><circle cx="19.5" cy="18" r="2.4"/></symbol>
   <symbol id="i-lab" viewBox="0 0 24 24"><path d="M8 3h8M10 3v6l-6 9q-1.6 3 2 3h12q3.6 0 2-3l-6-9V3M7 14q2-1 5 0t5 0"/><circle cx="11" cy="17" r=".5"/></symbol>
@@ -62,7 +64,6 @@
 {% assign sample_words = 'complex tasks in parallel' | split: ' ' %}
 {% capture decode_field %}
           <div class="cube"><canvas width="1100" height="450" aria-hidden="true"></canvas></div>
-          <span class="beam-stamp">SDAR2</span>
           <div class="beam-words" lang="en">
             {% for word in sample_words %}
             <span class="beam-slot"><span class="beam-word">{{ word }}</span><small></small></span>
@@ -133,6 +134,20 @@
     <div class="portrait"><img src="assets/qi/biqing-qi.jpg" alt="Biqing Qi · 齐弼卿" fetchpriority="high" width="1254" height="1254"></div>
   </div>
 </section>
+<section class="wrap openings" id="contact" aria-labelledby="c-title">
+  <div class="openings-copy">
+    <h2 id="c-title"><span class="intake">2027</span> <span class="en">Joint PhD openings</span><span class="zh">联合培养博士生招生</span></h2>
+    <p class="en"><span class="phrase">Prof. <a href="{{ bowen }}">Bowen Zhou</a></span> and I will jointly supervise <strong>2–3 PhD students</strong>. Partner universities include Tsinghua University, Shanghai Jiao Tong University, Fudan University and Harbin Institute of Technology.</p>
+    <p class="zh">团队计划招收 <strong>2–3 名博士生</strong>，由我与<a href="{{ bowen }}">周伯文教授</a><span class="phrase">共同指导。</span><span class="partners"><span class="phrase">联培高校包括</span><span class="phrase">清华大学、</span><span class="phrase">上海交通大学、</span><span class="phrase">复旦大学、</span><span class="phrase">哈尔滨工业大学等。</span></span></p>
+  </div>
+  <div class="openings-mail">
+    <p id="write-label"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span class="en">Interested? Email me</span><span class="zh">有意向的同学欢迎来信</span></p>
+    <address aria-labelledby="write-label">
+      <a href="mailto:{{ mail }}">{{ mail }}</a>
+      <a href="mailto:{{ lab_mail }}">{{ lab_mail }}</a>
+    </address>
+  </div>
+</section>
 <section class="wrap block highlights" id="research" aria-labelledby="r-title">
   <div class="section-head">
     <h2 id="r-title"><span class="en">Selected research</span><span class="zh">代表性研究</span></h2>
@@ -162,7 +177,7 @@
           </div>
           <svg class="icon enlarge" aria-hidden="true"><use href="#i-expand"/></svg>
         </a>
-        <noscript><a href="{{ sdar_url }}#sampler"><img src="assets/qi/sdar-preview.png" width="1092" height="448" alt="SDAR2 · Parallel decoding"></a></noscript>
+        <noscript><a href="{{ sdar_url }}#sampler"><img src="assets/qi/sdar-preview.png" width="1092" height="448" alt="Parallel decoding"></a></noscript>
       </div>
       {% else %}
       <div class="research-art agents-art" id="reaction-demo">
@@ -365,7 +380,7 @@
 <section class="block wrap people" id="-teams" aria-labelledby="t-title">
   <div class="section-head">
     <h2 id="t-title"><span class="en">Team</span><span class="zh">研究团队</span></h2>
-    <a class="more" href="#contact"><span class="en">Get in touch</span><span class="zh">联系我</span><svg class="icon turn" aria-hidden="true"><use href="#i-up"/></svg></a>
+    <a class="more" href="#contact"><span class="en">Get in touch</span><span class="zh">联系我</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
   </div>
   {% assign team = site.data.qi_people %}
   {% assign groups = 'members,interns' | split: ',' %}
@@ -446,8 +461,8 @@
   <p class="zh">从<a href="https://arxiv.org/abs/2403.02628">交互式持续学习</a>到 <a href="https://arxiv.org/abs/2510.26083">Nirvana</a>，我关注模型如何积累和复用知识。在 <a href="https://openreview.net/pdf?id=E7jZqo0A50">MARTI</a> 中，我们用强化学习训练多个智能体协同推理。在 <a href="https://arxiv.org/abs/2609.11147">ARCHE</a> 中，智能体借助计算化学工具检验自己提出的反应机理假设。</p>
 
   <h3><span class="en">Academic background</span><span class="zh">学术经历</span></h3>
-  <p class="en">I am a XingQi Researcher at Shanghai AI Lab and a Postdoctoral Fellow at the University of Hong Kong, where I work with Professor <a href="https://www.cs.hku.hk/index.php/people/academic-staff/mayi">Yi Ma</a>. I earned my PhD from Harbin Institute of Technology (<a href="https://aius.hit.edu.cn/12888/list.htm">AIUS</a>) through a joint program with Tsinghua University (<a href="https://c3i.ee.tsinghua.edu.cn/people/">C3I</a>). My advisors were Professors <a href="https://web.ee.tsinghua.edu.cn/zhoubowen/zh_CN/index.htm">Bowen Zhou</a> and <a href="https://homepage.hit.edu.cn/wuligang">Ligang Wu</a>.</p>
-  <p class="zh">我是上海人工智能实验室星启研究员、香港大学博士后研究员，合作导师为<a href="https://www.cs.hku.hk/index.php/people/academic-staff/mayi">马毅</a>教授。我在哈尔滨工业大学 <a href="https://aius.hit.edu.cn/12888/list.htm">AIUS 实验室</a>获得博士学位，由清华大学 <a href="https://c3i.ee.tsinghua.edu.cn/people/">C3I</a> 联合培养，师从<a href="https://web.ee.tsinghua.edu.cn/zhoubowen/zh_CN/index.htm">周伯文</a>教授和<a href="https://homepage.hit.edu.cn/wuligang">吴立刚</a>教授。</p>
+  <p class="en">I am a XingQi Researcher at Shanghai AI Lab and a Postdoctoral Fellow at the University of Hong Kong, where I work with Professor <a href="https://www.cs.hku.hk/index.php/people/academic-staff/mayi">Yi Ma</a>. I earned my PhD from Harbin Institute of Technology (<a href="https://aius.hit.edu.cn/12888/list.htm">AIUS</a>) through a joint program with Tsinghua University (<a href="https://c3i.ee.tsinghua.edu.cn/people/">C3I</a>). My advisors were Professors <a href="{{ bowen }}">Bowen Zhou</a> and <a href="https://homepage.hit.edu.cn/wuligang">Ligang Wu</a>.</p>
+  <p class="zh">我是上海人工智能实验室星启研究员、香港大学博士后研究员，合作导师为<a href="https://www.cs.hku.hk/index.php/people/academic-staff/mayi">马毅</a>教授。我在哈尔滨工业大学 <a href="https://aius.hit.edu.cn/12888/list.htm">AIUS 实验室</a>获得博士学位，由清华大学 <a href="https://c3i.ee.tsinghua.edu.cn/people/">C3I</a> 联合培养，师从<a href="{{ bowen }}">周伯文</a>教授和<a href="https://homepage.hit.edu.cn/wuligang">吴立刚</a>教授。</p>
 
   <details class="bio-service">
     <summary><span class="en">Research projects and academic service</span><span class="zh">科研项目与学术服务</span>{{ chevron }}</summary>
@@ -460,24 +475,15 @@
       <p>我担任中国工程院技术专班成员、国家供应链 AI 平台建设咨询委员会委员、中文信息学会具身智能专委会委员。</p>
     </div>
   </details>
-  <div class="bio-links">{{ team_link }}{{ xhs_link }}<a href="#contact" class="more"><span class="en">Contact for collaboration</span><span class="zh">学术合作与联系</span><svg class="icon turn" aria-hidden="true"><use href="#i-up"/></svg></a></div>
+  <div class="bio-links">{{ team_link }}{{ xhs_link }}<a href="#contact" class="more"><span class="en">Contact for collaboration</span><span class="zh">学术合作与联系</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></div>
 </article>
 </main>
-<footer class="footer" id="contact" aria-labelledby="c-title">
+<footer class="footer">
   <div class="wrap">
-    <div class="section-head">
-      <h2 id="c-title"><span class="en">Contact</span><span class="zh">联系我</span></h2>
-      <a href="#about-me" class="more"><span class="en">Back to top</span><span class="zh">回到顶部</span><svg aria-hidden="true" class="icon"><use href="#i-up"/></svg></a>
-    </div>
-    <p class="en">For research collaborations, please reach out at either address.</p>
-    <p class="zh">欢迎通过以下任一邮箱与我讨论研究和学术合作。</p>
-    <address>
-      <a href="mailto:{{ mail }}">{{ mail }}</a>
-      <a href="mailto:qibiqing@pjlab.org.cn">qibiqing@pjlab.org.cn</a>
-    </address>
     <div class="credit">
       <span>© Biqing Qi · 齐弼卿</span>
       <span class="credit-location"><span class="en">Shanghai, China</span><span class="zh">中国 · 上海</span></span>
+      <a class="more back-top" href="#about-me"><span class="en">Back to top</span><span class="zh">回到顶部</span><svg aria-hidden="true" class="icon"><use href="#i-up"/></svg></a>
       <a id="visitors" class="visitor-stats" href="https://clustrmaps.com/site/1c0pk" target="_blank" rel="noopener noreferrer" data-map="https://www.clustrmaps.com/map_v2.png?d=ujpjNGmVrdWti53wqBuAxF7eHAjpY90xVVy6lWB7ZdI&amp;cl=ffffff">
         <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-4m5 4V6m5 10V9"/></svg>
         <span class="en">Visitor stats</span><span class="zh">访客统计</span>
@@ -520,6 +526,7 @@
       </div>
       <div class="decode-board">
         <div class="beam-field beam-large">
+          <span class="beam-stamp">SDAR2</span>
           {{ decode_field }}
           <div class="beam-title"><span class="en">Token confidence</span><span class="zh">词元置信度</span></div>
           <span class="repair-stage"></span><span class="repair-sentence" lang="en"></span>
@@ -678,6 +685,6 @@
 <script type="application/json" id="irc-frames">{{ site.data.qi_sdar2.irc }}</script>
 <script src="assets/qi/profile.js"></script>
 <script src="assets/qi/motion.js?v=2"></script>
-<script src="assets/qi/demos.js?v=2"></script>
+<script src="assets/qi/demos.js?v=3"></script>
 </body>
 </html>

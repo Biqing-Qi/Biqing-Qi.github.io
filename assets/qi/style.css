@@ -119,8 +119,8 @@ html[lang=zh] .statement { max-width:575px; line-height:1.77 }
   min-width:clamp(220px,21vw,268px);
   border-left:1px solid var(--rule);
 }
-.openings-mail p {display:flex;align-items:center;gap:8px;color:var(--body);font-size:14px;line-height:1.5}
-.openings-mail .icon {color:var(--green);width:17px;height:17px}
+.openings-mail p {display:flex;align-items:center;gap:9px;color:var(--body);font:550 15px/1.5 var(--sans)}
+.openings-mail .icon {color:var(--green);width:18px;height:18px}
 .openings-mail address {
   display:flex;
   flex-direction:column;
